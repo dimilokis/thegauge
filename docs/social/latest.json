@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T20:22:36.932785+00:00",
+ "generated_at": "2026-11-28T22:45:52.734311+00:00",
  "assets": [
   {
    "symbol": "WLFI",
@@ -35,6 +35,14 @@
    "file": "BLUR.png"
   },
   {
+   "symbol": "GENIUS",
+   "name": "Genius",
+   "sigma": 2.77,
+   "from_btc_pct": 10,
+   "verdict": "Oversold",
+   "file": "GENIUS.png"
+  },
+  {
    "symbol": "ROBO",
    "name": "Fabric Protocol",
    "sigma": 2.75,
@@ -49,14 +57,6 @@
    "from_btc_pct": 5,
    "verdict": "Overbought",
    "file": "LISTA.png"
-  },
-  {
-   "symbol": "GENIUS",
-   "name": "Genius",
-   "sigma": 2.72,
-   "from_btc_pct": 10,
-   "verdict": "Oversold",
-   "file": "GENIUS.png"
   },
   {
    "symbol": "TLM",
