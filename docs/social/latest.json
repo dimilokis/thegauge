@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T19:15:51.528490+00:00",
+ "generated_at": "2026-11-28T20:15:49.299310+00:00",
  "assets": [
   {
    "symbol": "WLFI",
@@ -81,6 +81,14 @@
    "from_btc_pct": 6,
    "verdict": "Oversold",
    "file": "TRUMP.png"
+  },
+  {
+   "symbol": "PARTI",
+   "name": "Particle Network",
+   "sigma": 2.57,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "PARTI.png"
   },
   {
    "symbol": "THE",
