@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T20:15:49.299310+00:00",
+ "generated_at": "2026-11-28T20:22:36.932785+00:00",
  "assets": [
   {
    "symbol": "WLFI",
@@ -35,20 +35,20 @@
    "file": "BLUR.png"
   },
   {
-   "symbol": "LISTA",
-   "name": "Lista DAO",
-   "sigma": 2.96,
-   "from_btc_pct": 5,
-   "verdict": "Overbought",
-   "file": "LISTA.png"
-  },
-  {
    "symbol": "ROBO",
    "name": "Fabric Protocol",
    "sigma": 2.75,
    "from_btc_pct": 29,
    "verdict": "Oversold",
    "file": "ROBO.png"
+  },
+  {
+   "symbol": "LISTA",
+   "name": "Lista DAO",
+   "sigma": 2.73,
+   "from_btc_pct": 5,
+   "verdict": "Overbought",
+   "file": "LISTA.png"
   },
   {
    "symbol": "GENIUS",
