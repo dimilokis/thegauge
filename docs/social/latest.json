@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T22:45:52.734311+00:00",
+ "generated_at": "2026-11-29T00:45:47.235349+00:00",
  "assets": [
   {
    "symbol": "WLFI",
@@ -9,14 +9,6 @@
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "WLFI.png"
-  },
-  {
-   "symbol": "CFG",
-   "name": "Centrifuge",
-   "sigma": 5.72,
-   "from_btc_pct": 18,
-   "verdict": "Oversold",
-   "file": "CFG.png"
   },
   {
    "symbol": "RWUSD",
@@ -33,6 +25,14 @@
    "from_btc_pct": 2,
    "verdict": "Oversold",
    "file": "BLUR.png"
+  },
+  {
+   "symbol": "CFG",
+   "name": "Centrifuge",
+   "sigma": 3.12,
+   "from_btc_pct": 20,
+   "verdict": "Oversold",
+   "file": "CFG.png"
   },
   {
    "symbol": "GENIUS",
