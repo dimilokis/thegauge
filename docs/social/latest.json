@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T14:45:54.061053+00:00",
+ "generated_at": "2026-11-29T16:15:56.205685+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -21,8 +21,8 @@
   {
    "symbol": "ROBO",
    "name": "Fabric Protocol",
-   "sigma": 2.79,
-   "from_btc_pct": 37,
+   "sigma": 2.7,
+   "from_btc_pct": 36,
    "verdict": "Oversold",
    "file": "ROBO.png"
   },
@@ -37,8 +37,8 @@
   {
    "symbol": "WCT",
    "name": "WalletConnect Token",
-   "sigma": 2.57,
-   "from_btc_pct": 23,
+   "sigma": 2.55,
+   "from_btc_pct": 21,
    "verdict": "Oversold",
    "file": "WCT.png"
   }
