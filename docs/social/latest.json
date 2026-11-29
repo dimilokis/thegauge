@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T14:00:52.664277+00:00",
+ "generated_at": "2026-11-29T14:45:54.061053+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -21,8 +21,8 @@
   {
    "symbol": "ROBO",
    "name": "Fabric Protocol",
-   "sigma": 2.61,
-   "from_btc_pct": 35,
+   "sigma": 2.79,
+   "from_btc_pct": 37,
    "verdict": "Oversold",
    "file": "ROBO.png"
   },
