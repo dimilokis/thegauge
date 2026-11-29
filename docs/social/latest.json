@@ -1,12 +1,12 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T06:00:50.952056+00:00",
+ "generated_at": "2026-11-29T07:00:58.265535+00:00",
  "assets": [
   {
    "symbol": "RIF",
    "name": "Rootstock Infrastructure Framework",
-   "sigma": 2.93,
-   "from_btc_pct": 15,
+   "sigma": 2.59,
+   "from_btc_pct": 14,
    "verdict": "Oversold",
    "file": "RIF.png"
   },
