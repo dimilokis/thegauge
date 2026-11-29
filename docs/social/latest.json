@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T16:15:56.205685+00:00",
+ "generated_at": "2026-11-29T18:15:51.252546+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -27,20 +27,20 @@
    "file": "ROBO.png"
   },
   {
+   "symbol": "WCT",
+   "name": "WalletConnect Token",
+   "sigma": 2.69,
+   "from_btc_pct": 18,
+   "verdict": "Oversold",
+   "file": "WCT.png"
+  },
+  {
    "symbol": "RIF",
    "name": "Rootstock Infrastructure Framework",
    "sigma": 2.59,
    "from_btc_pct": 14,
    "verdict": "Oversold",
    "file": "RIF.png"
-  },
-  {
-   "symbol": "WCT",
-   "name": "WalletConnect Token",
-   "sigma": 2.55,
-   "from_btc_pct": 21,
-   "verdict": "Oversold",
-   "file": "WCT.png"
   }
  ]
 }
