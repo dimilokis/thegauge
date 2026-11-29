@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-29T00:45:47.235349+00:00",
+ "generated_at": "2026-11-29T01:15:46.453093+00:00",
  "assets": [
   {
    "symbol": "WLFI",
@@ -29,8 +29,8 @@
   {
    "symbol": "CFG",
    "name": "Centrifuge",
-   "sigma": 3.12,
-   "from_btc_pct": 20,
+   "sigma": 2.83,
+   "from_btc_pct": 21,
    "verdict": "Oversold",
    "file": "CFG.png"
   },
