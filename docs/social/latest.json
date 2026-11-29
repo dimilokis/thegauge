@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T10:30:55.190266+00:00",
+ "generated_at": "2026-11-29T11:15:54.862420+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -13,7 +13,7 @@
   {
    "symbol": "THE",
    "name": "Thena",
-   "sigma": 3.37,
+   "sigma": 3.11,
    "from_btc_pct": 26,
    "verdict": "Neutral",
    "file": "THE.png"
