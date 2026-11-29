@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T18:15:51.252546+00:00",
+ "generated_at": "2026-11-29T19:15:53.359305+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -9,6 +9,14 @@
    "from_btc_pct": 10,
    "verdict": "Neutral",
    "file": "JUV.png"
+  },
+  {
+   "symbol": "FOGO",
+   "name": "Fogo",
+   "sigma": 3.45,
+   "from_btc_pct": 20,
+   "verdict": "Oversold",
+   "file": "FOGO.png"
   },
   {
    "symbol": "THE",
