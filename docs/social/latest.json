@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T12:01:00.441473+00:00",
+ "generated_at": "2026-11-29T12:30:52.442227+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -13,8 +13,8 @@
   {
    "symbol": "THE",
    "name": "Thena",
-   "sigma": 2.77,
-   "from_btc_pct": 28,
+   "sigma": 3.03,
+   "from_btc_pct": 27,
    "verdict": "Oversold",
    "file": "THE.png"
   },
