@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T08:45:53.903806+00:00",
+ "generated_at": "2026-11-30T09:00:59.373691+00:00",
  "assets": [
   {
    "symbol": "RE",
@@ -19,6 +19,14 @@
    "file": "BLUR.png"
   },
   {
+   "symbol": "ROBO",
+   "name": "Fabric Protocol",
+   "sigma": 2.69,
+   "from_btc_pct": 24,
+   "verdict": "Oversold",
+   "file": "ROBO.png"
+  },
+  {
    "symbol": "YB",
    "name": "Yield Basis",
    "sigma": 2.61,
@@ -33,14 +41,6 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "OPG.png"
-  },
-  {
-   "symbol": "ROBO",
-   "name": "Fabric Protocol",
-   "sigma": 2.51,
-   "from_btc_pct": 24,
-   "verdict": "Oversold",
-   "file": "ROBO.png"
   }
  ]
 }
