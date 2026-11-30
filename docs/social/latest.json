@@ -1,70 +1,14 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-30T01:00:56.391525+00:00",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T06:15:46.173829+00:00",
  "assets": [
-  {
-   "symbol": "JUV",
-   "name": "Juventus Fan Token",
-   "sigma": 11.26,
-   "from_btc_pct": 10,
-   "verdict": "Neutral",
-   "file": "JUV.png"
-  },
-  {
-   "symbol": "EUL",
-   "name": "Euler",
-   "sigma": 3.62,
-   "from_btc_pct": 28,
-   "verdict": "Oversold",
-   "file": "EUL.png"
-  },
-  {
-   "symbol": "FOGO",
-   "name": "Fogo",
-   "sigma": 3.45,
-   "from_btc_pct": 20,
-   "verdict": "Oversold",
-   "file": "FOGO.png"
-  },
-  {
-   "symbol": "THE",
-   "name": "Thena",
-   "sigma": 3.03,
-   "from_btc_pct": 27,
-   "verdict": "Oversold",
-   "file": "THE.png"
-  },
   {
    "symbol": "BLUR",
    "name": "Blur",
-   "sigma": 2.84,
+   "sigma": 2.98,
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "BLUR.png"
-  },
-  {
-   "symbol": "WCT",
-   "name": "WalletConnect Token",
-   "sigma": 2.72,
-   "from_btc_pct": 23,
-   "verdict": "Oversold",
-   "file": "WCT.png"
-  },
-  {
-   "symbol": "ROBO",
-   "name": "Fabric Protocol",
-   "sigma": 2.7,
-   "from_btc_pct": 36,
-   "verdict": "Oversold",
-   "file": "ROBO.png"
-  },
-  {
-   "symbol": "RIF",
-   "name": "Rootstock Infrastructure Framework",
-   "sigma": 2.59,
-   "from_btc_pct": 14,
-   "verdict": "Oversold",
-   "file": "RIF.png"
   }
  ]
 }
