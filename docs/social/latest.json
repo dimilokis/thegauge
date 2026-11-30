@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T17:30:56.701452+00:00",
+ "generated_at": "2026-11-30T18:01:03.822282+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -59,6 +59,14 @@
    "file": "JST.png"
   },
   {
+   "symbol": "KITE",
+   "name": "Kite",
+   "sigma": 2.76,
+   "from_btc_pct": 3,
+   "verdict": "Neutral",
+   "file": "KITE.png"
+  },
+  {
    "symbol": "ROBO",
    "name": "Fabric Protocol",
    "sigma": 2.69,
@@ -89,14 +97,6 @@
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "WLFI.png"
-  },
-  {
-   "symbol": "KITE",
-   "name": "Kite",
-   "sigma": 2.52,
-   "from_btc_pct": 3,
-   "verdict": "Neutral",
-   "file": "KITE.png"
   }
  ]
 }
