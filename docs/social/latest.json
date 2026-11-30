@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T21:45:50.763703+00:00",
+ "generated_at": "2026-11-30T00:15:54.956128+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -9,6 +9,14 @@
    "from_btc_pct": 10,
    "verdict": "Neutral",
    "file": "JUV.png"
+  },
+  {
+   "symbol": "EUL",
+   "name": "Euler",
+   "sigma": 3.62,
+   "from_btc_pct": 28,
+   "verdict": "Oversold",
+   "file": "EUL.png"
   },
   {
    "symbol": "FOGO",
