@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T19:01:04.202831+00:00",
+ "generated_at": "2026-11-30T21:31:04.425288+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -9,6 +9,14 @@
    "from_btc_pct": 20,
    "verdict": "Neutral",
    "file": "VANA.png"
+  },
+  {
+   "symbol": "MANTRA",
+   "name": "MANTRA",
+   "sigma": 4.27,
+   "from_btc_pct": 4,
+   "verdict": "Neutral",
+   "file": "MANTRA.png"
   },
   {
    "symbol": "QTUM",
@@ -89,14 +97,6 @@
    "from_btc_pct": 16,
    "verdict": "Overbought",
    "file": "YB.png"
-  },
-  {
-   "symbol": "WLFI",
-   "name": "World Liberty Financial",
-   "sigma": 2.5,
-   "from_btc_pct": 1,
-   "verdict": "Oversold",
-   "file": "WLFI.png"
   }
  ]
 }
