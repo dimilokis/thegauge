@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T14:01:12.156611+00:00",
+ "generated_at": "2026-11-30T15:01:04.728048+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -93,8 +93,8 @@
   {
    "symbol": "CFG",
    "name": "Centrifuge",
-   "sigma": 2.58,
-   "from_btc_pct": 23,
+   "sigma": 2.53,
+   "from_btc_pct": 24,
    "verdict": "Oversold",
    "file": "CFG.png"
   }
