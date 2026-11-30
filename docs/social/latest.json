@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-30T00:15:54.956128+00:00",
+ "generated_at": "2026-11-30T01:00:56.391525+00:00",
  "assets": [
   {
    "symbol": "JUV",
@@ -33,6 +33,14 @@
    "from_btc_pct": 27,
    "verdict": "Oversold",
    "file": "THE.png"
+  },
+  {
+   "symbol": "BLUR",
+   "name": "Blur",
+   "sigma": 2.84,
+   "from_btc_pct": 0,
+   "verdict": "Oversold",
+   "file": "BLUR.png"
   },
   {
    "symbol": "WCT",
