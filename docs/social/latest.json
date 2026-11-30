@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T16:15:56.997634+00:00",
+ "generated_at": "2026-11-30T17:30:56.701452+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -25,6 +25,14 @@
    "from_btc_pct": 1,
    "verdict": "Oversold",
    "file": "ACT.png"
+  },
+  {
+   "symbol": "2Z",
+   "name": "DoubleZero",
+   "sigma": 3.44,
+   "from_btc_pct": 14,
+   "verdict": "Oversold",
+   "file": "2Z.png"
   },
   {
    "symbol": "OPG",
@@ -85,18 +93,10 @@
   {
    "symbol": "KITE",
    "name": "Kite",
-   "sigma": 2.61,
+   "sigma": 2.52,
    "from_btc_pct": 3,
    "verdict": "Neutral",
    "file": "KITE.png"
-  },
-  {
-   "symbol": "RE",
-   "name": "RE",
-   "sigma": 2.55,
-   "from_btc_pct": 27,
-   "verdict": "Oversold",
-   "file": "RE.png"
   }
  ]
 }
