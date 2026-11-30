@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T15:01:04.728048+00:00",
+ "generated_at": "2026-11-30T15:30:58.737028+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -33,6 +33,14 @@
    "from_btc_pct": 29,
    "verdict": "Oversold",
    "file": "RE.png"
+  },
+  {
+   "symbol": "OPG",
+   "name": "OpenGradient",
+   "sigma": 3.2,
+   "from_btc_pct": 1,
+   "verdict": "Neutral",
+   "file": "OPG.png"
   },
   {
    "symbol": "BLUR",
@@ -89,14 +97,6 @@
    "from_btc_pct": 3,
    "verdict": "Neutral",
    "file": "KITE.png"
-  },
-  {
-   "symbol": "CFG",
-   "name": "Centrifuge",
-   "sigma": 2.53,
-   "from_btc_pct": 24,
-   "verdict": "Oversold",
-   "file": "CFG.png"
   }
  ]
 }
