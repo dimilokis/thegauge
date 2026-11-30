@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T13:30:56.766324+00:00",
+ "generated_at": "2026-11-30T13:45:46.401108+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -57,6 +57,14 @@
    "from_btc_pct": 16,
    "verdict": "Overbought",
    "file": "YB.png"
+  },
+  {
+   "symbol": "CFG",
+   "name": "Centrifuge",
+   "sigma": 2.58,
+   "from_btc_pct": 23,
+   "verdict": "Oversold",
+   "file": "CFG.png"
   },
   {
    "symbol": "OPG",
