@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T13:45:46.401108+00:00",
+ "generated_at": "2026-11-30T14:01:12.156611+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -9,6 +9,22 @@
    "from_btc_pct": 20,
    "verdict": "Neutral",
    "file": "VANA.png"
+  },
+  {
+   "symbol": "QTUM",
+   "name": "Qtum",
+   "sigma": 4.2,
+   "from_btc_pct": 19,
+   "verdict": "Neutral",
+   "file": "QTUM.png"
+  },
+  {
+   "symbol": "ACT",
+   "name": "Act I The AI Prophecy",
+   "sigma": 3.82,
+   "from_btc_pct": 1,
+   "verdict": "Oversold",
+   "file": "ACT.png"
   },
   {
    "symbol": "RE",
@@ -59,20 +75,28 @@
    "file": "YB.png"
   },
   {
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "sigma": 2.61,
+   "from_btc_pct": 0,
+   "verdict": "Oversold",
+   "file": "WLFI.png"
+  },
+  {
+   "symbol": "KITE",
+   "name": "Kite",
+   "sigma": 2.61,
+   "from_btc_pct": 3,
+   "verdict": "Neutral",
+   "file": "KITE.png"
+  },
+  {
    "symbol": "CFG",
    "name": "Centrifuge",
    "sigma": 2.58,
    "from_btc_pct": 23,
    "verdict": "Oversold",
    "file": "CFG.png"
-  },
-  {
-   "symbol": "OPG",
-   "name": "OpenGradient",
-   "sigma": 2.54,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "OPG.png"
   }
  ]
 }
