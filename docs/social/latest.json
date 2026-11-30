@@ -1,7 +1,15 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T09:00:59.373691+00:00",
+ "generated_at": "2026-11-30T12:30:58.108313+00:00",
  "assets": [
+  {
+   "symbol": "VANA",
+   "name": "Vana",
+   "sigma": 7.6,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "VANA.png"
+  },
   {
    "symbol": "RE",
    "name": "RE",
