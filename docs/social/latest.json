@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T21:31:04.425288+00:00",
+ "generated_at": "2026-11-30T23:45:58.045359+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -9,6 +9,14 @@
    "from_btc_pct": 20,
    "verdict": "Neutral",
    "file": "VANA.png"
+  },
+  {
+   "symbol": "DEXE",
+   "name": "DeXe",
+   "sigma": 4.67,
+   "from_btc_pct": 24,
+   "verdict": "Oversold",
+   "file": "DEXE.png"
   },
   {
    "symbol": "MANTRA",
@@ -89,14 +97,6 @@
    "from_btc_pct": 16,
    "verdict": "Oversold",
    "file": "ENSO.png"
-  },
-  {
-   "symbol": "YB",
-   "name": "Yield Basis",
-   "sigma": 2.61,
-   "from_btc_pct": 16,
-   "verdict": "Overbought",
-   "file": "YB.png"
   }
  ]
 }
