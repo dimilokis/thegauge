@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T13:15:55.971664+00:00",
+ "generated_at": "2026-11-30T13:30:56.766324+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -25,6 +25,14 @@
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "BLUR.png"
+  },
+  {
+   "symbol": "JST",
+   "name": "JUST",
+   "sigma": 2.82,
+   "from_btc_pct": 5,
+   "verdict": "Strong Uptrend",
+   "file": "JST.png"
   },
   {
    "symbol": "ROBO",
