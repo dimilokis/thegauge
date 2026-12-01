@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T15:01:13.642618+00:00",
+ "generated_at": "2026-12-01T15:45:58.214401+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -17,6 +17,14 @@
    "from_btc_pct": 8,
    "verdict": "Neutral",
    "file": "TRUMP.png"
+  },
+  {
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "sigma": 2.91,
+   "from_btc_pct": 1,
+   "verdict": "Oversold",
+   "file": "WLFI.png"
   },
   {
    "symbol": "ACE",
