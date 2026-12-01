@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T17:01:02.906466+00:00",
+ "generated_at": "2026-12-01T18:15:55.518019+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -17,6 +17,14 @@
    "from_btc_pct": 8,
    "verdict": "Neutral",
    "file": "TRUMP.png"
+  },
+  {
+   "symbol": "SYRUP",
+   "name": "Maple Finance",
+   "sigma": 3.37,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "SYRUP.png"
   },
   {
    "symbol": "WLFI",
