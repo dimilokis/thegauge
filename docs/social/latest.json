@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T23:45:58.045359+00:00",
+ "generated_at": "2026-12-01T00:45:52.551777+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -27,14 +27,6 @@
    "file": "MANTRA.png"
   },
   {
-   "symbol": "QTUM",
-   "name": "Qtum",
-   "sigma": 4.2,
-   "from_btc_pct": 19,
-   "verdict": "Neutral",
-   "file": "QTUM.png"
-  },
-  {
    "symbol": "ACT",
    "name": "Act I The AI Prophecy",
    "sigma": 3.82,
@@ -49,6 +41,14 @@
    "from_btc_pct": 14,
    "verdict": "Oversold",
    "file": "2Z.png"
+  },
+  {
+   "symbol": "QTUM",
+   "name": "Qtum",
+   "sigma": 3.24,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "QTUM.png"
   },
   {
    "symbol": "OPG",
