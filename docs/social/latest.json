@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-12-01T01:16:00.108089+00:00",
+ "generated_at": "2026-12-01T02:45:58.441962+00:00",
  "assets": [
   {
    "symbol": "GAS",
@@ -67,14 +67,6 @@
    "file": "BLUR.png"
   },
   {
-   "symbol": "JST",
-   "name": "JUST",
-   "sigma": 2.82,
-   "from_btc_pct": 5,
-   "verdict": "Strong Uptrend",
-   "file": "JST.png"
-  },
-  {
    "symbol": "KITE",
    "name": "Kite",
    "sigma": 2.76,
@@ -91,10 +83,18 @@
    "file": "ROBO.png"
   },
   {
+   "symbol": "JST",
+   "name": "JUST",
+   "sigma": 2.61,
+   "from_btc_pct": 0,
+   "verdict": "Strong Uptrend",
+   "file": "JST.png"
+  },
+  {
    "symbol": "VANA",
    "name": "Vana",
    "sigma": 2.6,
-   "from_btc_pct": 15,
+   "from_btc_pct": 12,
    "verdict": "Oversold",
    "file": "VANA.png"
   }
