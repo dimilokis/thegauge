@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T09:15:55.266391+00:00",
+ "generated_at": "2026-12-01T09:31:02.199589+00:00",
  "assets": [
   {
    "symbol": "BERA",
@@ -11,20 +11,20 @@
    "file": "BERA.png"
   },
   {
+   "symbol": "ACE",
+   "name": "Fusionist",
+   "sigma": 2.7,
+   "from_btc_pct": 9,
+   "verdict": "Oversold",
+   "file": "ACE.png"
+  },
+  {
    "symbol": "JST",
    "name": "JUST",
    "sigma": 2.65,
    "from_btc_pct": 0,
    "verdict": "Strong Uptrend",
    "file": "JST.png"
-  },
-  {
-   "symbol": "ACE",
-   "name": "Fusionist",
-   "sigma": 2.57,
-   "from_btc_pct": 8,
-   "verdict": "Oversold",
-   "file": "ACE.png"
   }
  ]
 }
