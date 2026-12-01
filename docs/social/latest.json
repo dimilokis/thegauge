@@ -1,11 +1,11 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T03:46:01.858012+00:00",
+ "generated_at": "2026-12-01T04:16:01.940635+00:00",
  "assets": [
   {
    "symbol": "JST",
    "name": "JUST",
-   "sigma": 2.55,
+   "sigma": 2.82,
    "from_btc_pct": 0,
    "verdict": "Strong Uptrend",
    "file": "JST.png"
