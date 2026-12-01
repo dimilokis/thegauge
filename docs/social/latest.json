@@ -1,15 +1,7 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T07:15:54.415249+00:00",
+ "generated_at": "2026-12-01T07:31:02.572848+00:00",
  "assets": [
-  {
-   "symbol": "BERA",
-   "name": "Berachain",
-   "sigma": 2.97,
-   "from_btc_pct": 10,
-   "verdict": "Oversold",
-   "file": "BERA.png"
-  },
   {
    "symbol": "JST",
    "name": "JUST",
@@ -17,6 +9,14 @@
    "from_btc_pct": 0,
    "verdict": "Strong Uptrend",
    "file": "JST.png"
+  },
+  {
+   "symbol": "BERA",
+   "name": "Berachain",
+   "sigma": 2.58,
+   "from_btc_pct": 10,
+   "verdict": "Oversold",
+   "file": "BERA.png"
   }
  ]
 }
