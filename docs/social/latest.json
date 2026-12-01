@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T13:46:00.380341+00:00",
+ "generated_at": "2026-12-01T14:01:21.855369+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -9,14 +9,6 @@
    "from_btc_pct": 24,
    "verdict": "Neutral",
    "file": "VANA.png"
-  },
-  {
-   "symbol": "BERA",
-   "name": "Berachain",
-   "sigma": 3.86,
-   "from_btc_pct": 11,
-   "verdict": "Oversold",
-   "file": "BERA.png"
   },
   {
    "symbol": "SKY",
@@ -41,6 +33,14 @@
    "from_btc_pct": 0,
    "verdict": "Strong Uptrend",
    "file": "JST.png"
+  },
+  {
+   "symbol": "BERA",
+   "name": "Berachain",
+   "sigma": 2.51,
+   "from_btc_pct": 10,
+   "verdict": "Oversold",
+   "file": "BERA.png"
   }
  ]
 }
