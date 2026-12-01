@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T18:15:55.518019+00:00",
+ "generated_at": "2026-12-01T22:31:00.958026+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -11,12 +11,12 @@
    "file": "VANA.png"
   },
   {
-   "symbol": "TRUMP",
-   "name": "Official Trump",
-   "sigma": 3.75,
+   "symbol": "ACE",
+   "name": "Fusionist",
+   "sigma": 3.5,
    "from_btc_pct": 8,
-   "verdict": "Neutral",
-   "file": "TRUMP.png"
+   "verdict": "Oversold",
+   "file": "ACE.png"
   },
   {
    "symbol": "SYRUP",
@@ -35,14 +35,6 @@
    "file": "WLFI.png"
   },
   {
-   "symbol": "ACE",
-   "name": "Fusionist",
-   "sigma": 2.79,
-   "from_btc_pct": 8,
-   "verdict": "Oversold",
-   "file": "ACE.png"
-  },
-  {
    "symbol": "SKY",
    "name": "Sky",
    "sigma": 2.75,
@@ -57,6 +49,14 @@
    "from_btc_pct": 11,
    "verdict": "Oversold",
    "file": "BERA.png"
+  },
+  {
+   "symbol": "TRUMP",
+   "name": "Official Trump",
+   "sigma": 2.73,
+   "from_btc_pct": 6,
+   "verdict": "Neutral",
+   "file": "TRUMP.png"
   },
   {
    "symbol": "JST",
