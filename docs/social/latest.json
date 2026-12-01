@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T22:31:00.958026+00:00",
+ "generated_at": "2026-12-01T23:46:01.135791+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -9,14 +9,6 @@
    "from_btc_pct": 24,
    "verdict": "Neutral",
    "file": "VANA.png"
-  },
-  {
-   "symbol": "ACE",
-   "name": "Fusionist",
-   "sigma": 3.5,
-   "from_btc_pct": 8,
-   "verdict": "Oversold",
-   "file": "ACE.png"
   },
   {
    "symbol": "SYRUP",
@@ -73,6 +65,14 @@
    "from_btc_pct": 10,
    "verdict": "Oversold",
    "file": "RESOLV.png"
+  },
+  {
+   "symbol": "ACE",
+   "name": "Fusionist",
+   "sigma": 2.51,
+   "from_btc_pct": 6,
+   "verdict": "Oversold",
+   "file": "ACE.png"
   }
  ]
 }
