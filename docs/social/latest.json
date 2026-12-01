@@ -1,102 +1,14 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-12-01T02:45:58.441962+00:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T03:46:01.858012+00:00",
  "assets": [
-  {
-   "symbol": "GAS",
-   "name": "Gas",
-   "sigma": 4.92,
-   "from_btc_pct": 38,
-   "verdict": "Neutral",
-   "file": "GAS.png"
-  },
-  {
-   "symbol": "DEXE",
-   "name": "DeXe",
-   "sigma": 4.67,
-   "from_btc_pct": 24,
-   "verdict": "Oversold",
-   "file": "DEXE.png"
-  },
-  {
-   "symbol": "MANTRA",
-   "name": "MANTRA",
-   "sigma": 4.27,
-   "from_btc_pct": 4,
-   "verdict": "Neutral",
-   "file": "MANTRA.png"
-  },
-  {
-   "symbol": "ACT",
-   "name": "Act I The AI Prophecy",
-   "sigma": 3.82,
-   "from_btc_pct": 1,
-   "verdict": "Oversold",
-   "file": "ACT.png"
-  },
-  {
-   "symbol": "2Z",
-   "name": "DoubleZero",
-   "sigma": 3.44,
-   "from_btc_pct": 14,
-   "verdict": "Oversold",
-   "file": "2Z.png"
-  },
-  {
-   "symbol": "QTUM",
-   "name": "Qtum",
-   "sigma": 3.24,
-   "from_btc_pct": 20,
-   "verdict": "Neutral",
-   "file": "QTUM.png"
-  },
-  {
-   "symbol": "OPG",
-   "name": "OpenGradient",
-   "sigma": 3.2,
-   "from_btc_pct": 1,
-   "verdict": "Neutral",
-   "file": "OPG.png"
-  },
-  {
-   "symbol": "BLUR",
-   "name": "Blur",
-   "sigma": 2.98,
-   "from_btc_pct": 0,
-   "verdict": "Oversold",
-   "file": "BLUR.png"
-  },
-  {
-   "symbol": "KITE",
-   "name": "Kite",
-   "sigma": 2.76,
-   "from_btc_pct": 3,
-   "verdict": "Neutral",
-   "file": "KITE.png"
-  },
-  {
-   "symbol": "ROBO",
-   "name": "Fabric Protocol",
-   "sigma": 2.69,
-   "from_btc_pct": 24,
-   "verdict": "Oversold",
-   "file": "ROBO.png"
-  },
   {
    "symbol": "JST",
    "name": "JUST",
-   "sigma": 2.61,
+   "sigma": 2.55,
    "from_btc_pct": 0,
    "verdict": "Strong Uptrend",
    "file": "JST.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 2.6,
-   "from_btc_pct": 12,
-   "verdict": "Oversold",
-   "file": "VANA.png"
   }
  ]
 }
