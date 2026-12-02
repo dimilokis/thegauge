@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T10:31:00.147698+00:00",
+ "generated_at": "2026-12-02T11:30:59.298381+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -9,6 +9,14 @@
    "from_btc_pct": 4,
    "verdict": "Overbought",
    "file": "MEME.png"
+  },
+  {
+   "symbol": "ANIME",
+   "name": "Animecoin",
+   "sigma": 4.19,
+   "from_btc_pct": 28,
+   "verdict": "Neutral",
+   "file": "ANIME.png"
   },
   {
    "symbol": "RARE",
