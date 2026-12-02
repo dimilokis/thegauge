@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T09:01:01.552515+00:00",
+ "generated_at": "2026-12-02T09:10:23.194316+00:00",
  "assets": [
   {
    "symbol": "RARE",
@@ -9,6 +9,14 @@
    "from_btc_pct": 12,
    "verdict": "Neutral",
    "file": "RARE.png"
+  },
+  {
+   "symbol": "BARD",
+   "name": "Lombard",
+   "sigma": 3.04,
+   "from_btc_pct": 0,
+   "verdict": "Oversold",
+   "file": "BARD.png"
   },
   {
    "symbol": "RESOLV",
@@ -25,14 +33,6 @@
    "from_btc_pct": 18,
    "verdict": "Neutral",
    "file": "VANA.png"
-  },
-  {
-   "symbol": "BARD",
-   "name": "Lombard",
-   "sigma": 2.58,
-   "from_btc_pct": 0,
-   "verdict": "Oversold",
-   "file": "BARD.png"
   }
  ]
 }
