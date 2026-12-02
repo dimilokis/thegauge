@@ -1,7 +1,15 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T09:30:54.498084+00:00",
+ "generated_at": "2026-12-02T10:15:50.201710+00:00",
  "assets": [
+  {
+   "symbol": "MEME",
+   "name": "MEMETOON",
+   "sigma": 32.23,
+   "from_btc_pct": 4,
+   "verdict": "Overbought",
+   "file": "MEME.png"
+  },
   {
    "symbol": "RARE",
    "name": "SuperRare",
