@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T07:15:57.703672+00:00",
+ "generated_at": "2026-12-02T09:01:01.552515+00:00",
  "assets": [
   {
    "symbol": "RARE",
@@ -9,6 +9,14 @@
    "from_btc_pct": 12,
    "verdict": "Neutral",
    "file": "RARE.png"
+  },
+  {
+   "symbol": "RESOLV",
+   "name": "Resolv",
+   "sigma": 2.91,
+   "from_btc_pct": 22,
+   "verdict": "Neutral",
+   "file": "RESOLV.png"
   },
   {
    "symbol": "VANA",
