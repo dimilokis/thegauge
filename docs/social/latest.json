@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T18:31:08.465230+00:00",
+ "generated_at": "2026-12-02T20:01:07.577150+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -59,20 +59,20 @@
    "file": "ANIME.png"
   },
   {
+   "symbol": "SAHARA",
+   "name": "Sahara AI",
+   "sigma": 2.72,
+   "from_btc_pct": 8,
+   "verdict": "Oversold",
+   "file": "SAHARA.png"
+  },
+  {
    "symbol": "DOGS",
    "name": "Dogs",
    "sigma": 2.63,
    "from_btc_pct": 28,
    "verdict": "Oversold",
    "file": "DOGS.png"
-  },
-  {
-   "symbol": "SAHARA",
-   "name": "Sahara AI",
-   "sigma": 2.58,
-   "from_btc_pct": 7,
-   "verdict": "Oversold",
-   "file": "SAHARA.png"
   },
   {
    "symbol": "RESOLV",
