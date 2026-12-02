@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T05:30:58.415281+00:00",
+ "generated_at": "2026-12-02T06:01:02.536772+00:00",
  "assets": [
   {
    "symbol": "VANA",
@@ -13,7 +13,7 @@
   {
    "symbol": "BARD",
    "name": "Lombard",
-   "sigma": 2.51,
+   "sigma": 2.58,
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "BARD.png"
