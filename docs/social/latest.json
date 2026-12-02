@@ -1,11 +1,11 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T09:10:23.194316+00:00",
+ "generated_at": "2026-12-02T09:30:54.498084+00:00",
  "assets": [
   {
    "symbol": "RARE",
    "name": "SuperRare",
-   "sigma": 3.86,
+   "sigma": 3.07,
    "from_btc_pct": 12,
    "verdict": "Neutral",
    "file": "RARE.png"
