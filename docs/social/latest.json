@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T15:45:52.207200+00:00",
+ "generated_at": "2026-12-02T16:31:03.644462+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -49,6 +49,14 @@
    "from_btc_pct": 36,
    "verdict": "Neutral",
    "file": "ANIME.png"
+  },
+  {
+   "symbol": "DOGS",
+   "name": "Dogs",
+   "sigma": 2.63,
+   "from_btc_pct": 28,
+   "verdict": "Oversold",
+   "file": "DOGS.png"
   },
   {
    "symbol": "SAHARA",
