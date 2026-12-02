@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T10:15:50.201710+00:00",
+ "generated_at": "2026-12-02T10:31:00.147698+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -27,20 +27,20 @@
    "file": "BARD.png"
   },
   {
-   "symbol": "RESOLV",
-   "name": "Resolv",
-   "sigma": 2.91,
-   "from_btc_pct": 22,
-   "verdict": "Neutral",
-   "file": "RESOLV.png"
-  },
-  {
    "symbol": "VANA",
    "name": "Vana",
    "sigma": 2.73,
    "from_btc_pct": 18,
    "verdict": "Neutral",
    "file": "VANA.png"
+  },
+  {
+   "symbol": "RESOLV",
+   "name": "Resolv",
+   "sigma": 2.56,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "RESOLV.png"
   }
  ]
 }
