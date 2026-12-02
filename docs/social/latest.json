@@ -1,7 +1,15 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T06:01:02.536772+00:00",
+ "generated_at": "2026-12-02T07:15:57.703672+00:00",
  "assets": [
+  {
+   "symbol": "RARE",
+   "name": "SuperRare",
+   "sigma": 3.86,
+   "from_btc_pct": 12,
+   "verdict": "Neutral",
+   "file": "RARE.png"
+  },
   {
    "symbol": "VANA",
    "name": "Vana",
