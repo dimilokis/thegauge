@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T14:01:07.976241+00:00",
+ "generated_at": "2026-12-02T15:45:52.207200+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -49,6 +49,14 @@
    "from_btc_pct": 36,
    "verdict": "Neutral",
    "file": "ANIME.png"
+  },
+  {
+   "symbol": "SAHARA",
+   "name": "Sahara AI",
+   "sigma": 2.58,
+   "from_btc_pct": 7,
+   "verdict": "Oversold",
+   "file": "SAHARA.png"
   },
   {
    "symbol": "RESOLV",
