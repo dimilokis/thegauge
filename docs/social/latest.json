@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T13:31:10.548188+00:00",
+ "generated_at": "2026-12-02T14:01:07.976241+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -9,6 +9,14 @@
    "from_btc_pct": 4,
    "verdict": "Overbought",
    "file": "MEME.png"
+  },
+  {
+   "symbol": "PNUT",
+   "name": "Peanut the Squirrel",
+   "sigma": 3.46,
+   "from_btc_pct": 29,
+   "verdict": "Neutral",
+   "file": "PNUT.png"
   },
   {
    "symbol": "RARE",
