@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T18:16:03.123876+00:00",
+ "generated_at": "2026-12-02T18:31:08.465230+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -9,6 +9,14 @@
    "from_btc_pct": 4,
    "verdict": "Overbought",
    "file": "MEME.png"
+  },
+  {
+   "symbol": "APE",
+   "name": "ApeCoin",
+   "sigma": 4.3,
+   "from_btc_pct": 34,
+   "verdict": "Oversold",
+   "file": "APE.png"
   },
   {
    "symbol": "PNUT",
@@ -73,6 +81,14 @@
    "from_btc_pct": 20,
    "verdict": "Neutral",
    "file": "RESOLV.png"
+  },
+  {
+   "symbol": "MARSCOIN",
+   "name": "MarsCoin",
+   "sigma": 2.5,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "MARSCOIN.png"
   }
  ]
 }
