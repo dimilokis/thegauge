@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T12:01:13.570684+00:00",
+ "generated_at": "2026-12-03T12:15:58.851221+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -17,6 +17,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "CKB.png"
+  },
+  {
+   "symbol": "ZRO",
+   "name": "LayerZero",
+   "sigma": 2.97,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "ZRO.png"
   },
   {
    "symbol": "ALGO",
@@ -57,6 +65,14 @@
    "from_btc_pct": 11,
    "verdict": "Oversold",
    "file": "SAHARA.png"
+  },
+  {
+   "symbol": "JST",
+   "name": "JUST",
+   "sigma": 2.51,
+   "from_btc_pct": 9,
+   "verdict": "Neutral",
+   "file": "JST.png"
   }
  ]
 }
