@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T07:31:01.984913+00:00",
+ "generated_at": "2026-12-03T08:15:53.692112+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -9,6 +9,14 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "ASTER.png"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "sigma": 2.86,
+   "from_btc_pct": 28,
+   "verdict": "Neutral",
+   "file": "ALGO.png"
   },
   {
    "symbol": "DOGS",
