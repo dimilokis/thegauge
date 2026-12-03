@@ -1,7 +1,15 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T15:15:54.830704+00:00",
+ "generated_at": "2026-12-03T15:30:59.055818+00:00",
  "assets": [
+  {
+   "symbol": "ALLO",
+   "name": "Allora",
+   "sigma": 4.93,
+   "from_btc_pct": 4,
+   "verdict": "Oversold",
+   "file": "ALLO.png"
+  },
   {
    "symbol": "ASTER",
    "name": "Aster",
