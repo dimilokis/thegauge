@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T15:45:59.823628+00:00",
+ "generated_at": "2026-12-03T16:15:53.661257+00:00",
  "assets": [
   {
    "symbol": "ALLO",
@@ -11,20 +11,20 @@
    "file": "ALLO.png"
   },
   {
-   "symbol": "ASTER",
-   "name": "Aster",
-   "sigma": 3.68,
-   "from_btc_pct": 38,
-   "verdict": "Oversold",
-   "file": "ASTER.png"
-  },
-  {
    "symbol": "CKB",
    "name": "Nervos Network",
    "sigma": 3.23,
    "from_btc_pct": 1,
    "verdict": "Neutral",
    "file": "CKB.png"
+  },
+  {
+   "symbol": "ASTER",
+   "name": "Aster",
+   "sigma": 3.15,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "ASTER.png"
   },
   {
    "symbol": "ZRO",
@@ -41,6 +41,14 @@
    "from_btc_pct": 28,
    "verdict": "Neutral",
    "file": "ALGO.png"
+  },
+  {
+   "symbol": "SNXXB",
+   "name": "Tradr 2X Long SNDK ETF (bStocks Tokenized ETF)",
+   "sigma": 2.82,
+   "from_btc_pct": 6,
+   "verdict": "Neutral",
+   "file": "SNXXB.png"
   },
   {
    "symbol": "STRK",
