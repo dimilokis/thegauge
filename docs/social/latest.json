@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T12:15:58.851221+00:00",
+ "generated_at": "2026-12-03T13:01:07.930674+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -13,8 +13,8 @@
   {
    "symbol": "CKB",
    "name": "Nervos Network",
-   "sigma": 3.07,
-   "from_btc_pct": 0,
+   "sigma": 3.23,
+   "from_btc_pct": 1,
    "verdict": "Neutral",
    "file": "CKB.png"
   },
