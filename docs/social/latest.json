@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T22:30:55.394892+00:00",
+ "generated_at": "2026-12-03T02:15:57.244144+00:00",
  "assets": [
   {
    "symbol": "MEME",
@@ -41,6 +41,14 @@
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "BARD.png"
+  },
+  {
+   "symbol": "PARTI",
+   "name": "Particle Network",
+   "sigma": 2.91,
+   "from_btc_pct": 0,
+   "verdict": "Oversold",
+   "file": "PARTI.png"
   },
   {
    "symbol": "VANA",
