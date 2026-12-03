@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T18:45:56.220689+00:00",
+ "generated_at": "2026-12-03T21:15:58.097462+00:00",
  "assets": [
   {
    "symbol": "ALLO",
@@ -94,7 +94,7 @@
    "symbol": "SAHARA",
    "name": "Sahara AI",
    "sigma": 2.54,
-   "from_btc_pct": 14,
+   "from_btc_pct": 15,
    "verdict": "Oversold",
    "file": "SAHARA.png"
   }
