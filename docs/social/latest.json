@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T11:47:41.963898+00:00",
+ "generated_at": "2026-12-03T12:01:13.570684+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -9,6 +9,14 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "ASTER.png"
+  },
+  {
+   "symbol": "CKB",
+   "name": "Nervos Network",
+   "sigma": 3.07,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "CKB.png"
   },
   {
    "symbol": "ALGO",
