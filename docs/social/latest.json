@@ -1,7 +1,15 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T06:45:51.699229+00:00",
+ "generated_at": "2026-12-03T07:31:01.984913+00:00",
  "assets": [
+  {
+   "symbol": "ASTER",
+   "name": "Aster",
+   "sigma": 3.68,
+   "from_btc_pct": 38,
+   "verdict": "Oversold",
+   "file": "ASTER.png"
+  },
   {
    "symbol": "DOGS",
    "name": "Dogs",
