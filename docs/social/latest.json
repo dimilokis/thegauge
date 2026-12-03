@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T11:16:00.388541+00:00",
+ "generated_at": "2026-12-03T11:47:41.963898+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -19,6 +19,14 @@
    "file": "ALGO.png"
   },
   {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "sigma": 2.67,
+   "from_btc_pct": 5,
+   "verdict": "Neutral",
+   "file": "STRK.png"
+  },
+  {
    "symbol": "DOGS",
    "name": "Dogs",
    "sigma": 2.64,
@@ -33,14 +41,6 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "PNUT.png"
-  },
-  {
-   "symbol": "STRK",
-   "name": "Starknet",
-   "sigma": 2.59,
-   "from_btc_pct": 5,
-   "verdict": "Neutral",
-   "file": "STRK.png"
   },
   {
    "symbol": "SAHARA",
