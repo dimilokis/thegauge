@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T17:31:07.691050+00:00",
+ "generated_at": "2026-12-03T17:45:49.667095+00:00",
  "assets": [
   {
    "symbol": "ALLO",
@@ -43,20 +43,20 @@
    "file": "SNXXB.png"
   },
   {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "sigma": 2.74,
+   "from_btc_pct": 1,
+   "verdict": "Neutral",
+   "file": "ZEC.png"
+  },
+  {
    "symbol": "STRK",
    "name": "Starknet",
    "sigma": 2.67,
    "from_btc_pct": 5,
    "verdict": "Neutral",
    "file": "STRK.png"
-  },
-  {
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "sigma": 2.65,
-   "from_btc_pct": 3,
-   "verdict": "Neutral",
-   "file": "ZEC.png"
   },
   {
    "symbol": "DOGS",
@@ -94,7 +94,7 @@
    "symbol": "SAHARA",
    "name": "Sahara AI",
    "sigma": 2.54,
-   "from_btc_pct": 11,
+   "from_btc_pct": 14,
    "verdict": "Oversold",
    "file": "SAHARA.png"
   }
