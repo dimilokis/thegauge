@@ -1,102 +1,14 @@
 {
- "date": "2026-12-02",
- "generated_at": "2026-12-03T02:15:57.244144+00:00",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T06:45:51.699229+00:00",
  "assets": [
-  {
-   "symbol": "MEME",
-   "name": "MEMETOON",
-   "sigma": 32.23,
-   "from_btc_pct": 4,
-   "verdict": "Overbought",
-   "file": "MEME.png"
-  },
-  {
-   "symbol": "APE",
-   "name": "ApeCoin",
-   "sigma": 4.3,
-   "from_btc_pct": 34,
-   "verdict": "Oversold",
-   "file": "APE.png"
-  },
-  {
-   "symbol": "PNUT",
-   "name": "Peanut the Squirrel",
-   "sigma": 3.46,
-   "from_btc_pct": 29,
-   "verdict": "Neutral",
-   "file": "PNUT.png"
-  },
-  {
-   "symbol": "RARE",
-   "name": "SuperRare",
-   "sigma": 3.07,
-   "from_btc_pct": 12,
-   "verdict": "Neutral",
-   "file": "RARE.png"
-  },
-  {
-   "symbol": "BARD",
-   "name": "Lombard",
-   "sigma": 3.04,
-   "from_btc_pct": 0,
-   "verdict": "Oversold",
-   "file": "BARD.png"
-  },
-  {
-   "symbol": "PARTI",
-   "name": "Particle Network",
-   "sigma": 2.91,
-   "from_btc_pct": 0,
-   "verdict": "Oversold",
-   "file": "PARTI.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 2.73,
-   "from_btc_pct": 18,
-   "verdict": "Neutral",
-   "file": "VANA.png"
-  },
-  {
-   "symbol": "ANIME",
-   "name": "Animecoin",
-   "sigma": 2.72,
-   "from_btc_pct": 36,
-   "verdict": "Neutral",
-   "file": "ANIME.png"
-  },
-  {
-   "symbol": "SAHARA",
-   "name": "Sahara AI",
-   "sigma": 2.72,
-   "from_btc_pct": 7,
-   "verdict": "Oversold",
-   "file": "SAHARA.png"
-  },
   {
    "symbol": "DOGS",
    "name": "Dogs",
-   "sigma": 2.63,
-   "from_btc_pct": 28,
+   "sigma": 2.64,
+   "from_btc_pct": 18,
    "verdict": "Oversold",
    "file": "DOGS.png"
-  },
-  {
-   "symbol": "RESOLV",
-   "name": "Resolv",
-   "sigma": 2.56,
-   "from_btc_pct": 20,
-   "verdict": "Neutral",
-   "file": "RESOLV.png"
-  },
-  {
-   "symbol": "MARSCOIN",
-   "name": "MarsCoin",
-   "sigma": 2.5,
-   "from_btc_pct": 20,
-   "verdict": "Neutral",
-   "file": "MARSCOIN.png"
   }
  ]
 }
