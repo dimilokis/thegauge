@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T15:30:59.055818+00:00",
+ "generated_at": "2026-12-03T15:45:59.823628+00:00",
  "assets": [
   {
    "symbol": "ALLO",
@@ -49,6 +49,14 @@
    "from_btc_pct": 5,
    "verdict": "Neutral",
    "file": "STRK.png"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "sigma": 2.65,
+   "from_btc_pct": 3,
+   "verdict": "Neutral",
+   "file": "ZEC.png"
   },
   {
    "symbol": "DOGS",
