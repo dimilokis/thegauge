@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T13:01:07.930674+00:00",
+ "generated_at": "2026-12-03T15:15:54.830704+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -51,6 +51,14 @@
    "file": "DOGS.png"
   },
   {
+   "symbol": "JST",
+   "name": "JUST",
+   "sigma": 2.62,
+   "from_btc_pct": 7,
+   "verdict": "Neutral",
+   "file": "JST.png"
+  },
+  {
    "symbol": "PNUT",
    "name": "Peanut the Squirrel",
    "sigma": 2.6,
@@ -65,14 +73,6 @@
    "from_btc_pct": 11,
    "verdict": "Oversold",
    "file": "SAHARA.png"
-  },
-  {
-   "symbol": "JST",
-   "name": "JUST",
-   "sigma": 2.51,
-   "from_btc_pct": 9,
-   "verdict": "Neutral",
-   "file": "JST.png"
   }
  ]
 }
