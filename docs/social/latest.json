@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T09:30:58.764284+00:00",
+ "generated_at": "2026-12-03T10:45:57.088366+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -25,6 +25,14 @@
    "from_btc_pct": 18,
    "verdict": "Oversold",
    "file": "DOGS.png"
+  },
+  {
+   "symbol": "PNUT",
+   "name": "Peanut the Squirrel",
+   "sigma": 2.6,
+   "from_btc_pct": 38,
+   "verdict": "Oversold",
+   "file": "PNUT.png"
   },
   {
    "symbol": "SAHARA",
