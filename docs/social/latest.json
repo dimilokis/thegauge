@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T08:15:53.692112+00:00",
+ "generated_at": "2026-12-03T08:45:52.583952+00:00",
  "assets": [
   {
    "symbol": "ASTER",
@@ -25,6 +25,14 @@
    "from_btc_pct": 18,
    "verdict": "Oversold",
    "file": "DOGS.png"
+  },
+  {
+   "symbol": "SAHARA",
+   "name": "Sahara AI",
+   "sigma": 2.54,
+   "from_btc_pct": 10,
+   "verdict": "Oversold",
+   "file": "SAHARA.png"
   }
  ]
 }
