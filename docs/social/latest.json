@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T19:15:54.463030+00:00",
+ "generated_at": "2026-12-04T19:45:56.920124+00:00",
  "assets": [
   {
    "symbol": "ACT",
@@ -33,6 +33,14 @@
    "from_btc_pct": 8,
    "verdict": "Oversold",
    "file": "ZK.png"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "sigma": 2.65,
+   "from_btc_pct": 21,
+   "verdict": "Neutral",
+   "file": "SKY.png"
   },
   {
    "symbol": "BIGTIME",
@@ -81,14 +89,6 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "FF.png"
-  },
-  {
-   "symbol": "SKY",
-   "name": "Sky",
-   "sigma": 2.5,
-   "from_btc_pct": 20,
-   "verdict": "Neutral",
-   "file": "SKY.png"
   }
  ]
 }
