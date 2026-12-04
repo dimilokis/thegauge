@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T21:30:57.785937+00:00",
+ "generated_at": "2026-12-04T22:16:01.615537+00:00",
  "assets": [
   {
    "symbol": "APE",
@@ -67,6 +67,14 @@
    "file": "WLFI.png"
   },
   {
+   "symbol": "BIGTIME",
+   "name": "Big Time",
+   "sigma": 2.63,
+   "from_btc_pct": 1,
+   "verdict": "Oversold",
+   "file": "BIGTIME.png"
+  },
+  {
    "symbol": "GRAM",
    "name": "Gram (prev. Toncoin)",
    "sigma": 2.6,
@@ -81,14 +89,6 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "ALGO.png"
-  },
-  {
-   "symbol": "BIGTIME",
-   "name": "Big Time",
-   "sigma": 2.51,
-   "from_btc_pct": 1,
-   "verdict": "Oversold",
-   "file": "BIGTIME.png"
   },
   {
    "symbol": "KORUB",
