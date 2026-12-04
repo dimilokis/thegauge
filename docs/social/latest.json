@@ -1,19 +1,11 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T19:01:02.507895+00:00",
+ "generated_at": "2026-12-04T19:15:54.463030+00:00",
  "assets": [
-  {
-   "symbol": "BIGTIME",
-   "name": "Big Time",
-   "sigma": 3.0,
-   "from_btc_pct": 4,
-   "verdict": "Oversold",
-   "file": "BIGTIME.png"
-  },
   {
    "symbol": "ACT",
    "name": "Act I The AI Prophecy",
-   "sigma": 2.77,
+   "sigma": 3.67,
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "ACT.png"
@@ -41,6 +33,14 @@
    "from_btc_pct": 8,
    "verdict": "Oversold",
    "file": "ZK.png"
+  },
+  {
+   "symbol": "BIGTIME",
+   "name": "Big Time",
+   "sigma": 2.63,
+   "from_btc_pct": 2,
+   "verdict": "Oversold",
+   "file": "BIGTIME.png"
   },
   {
    "symbol": "GRAM",
@@ -81,6 +81,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "FF.png"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "sigma": 2.5,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "SKY.png"
   }
  ]
 }
