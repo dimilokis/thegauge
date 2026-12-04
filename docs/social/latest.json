@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T11:45:50.956139+00:00",
+ "generated_at": "2026-12-04T12:15:53.862688+00:00",
  "assets": [
   {
    "symbol": "BIGTIME",
@@ -9,6 +9,14 @@
    "from_btc_pct": 4,
    "verdict": "Neutral",
    "file": "BIGTIME.png"
+  },
+  {
+   "symbol": "ACT",
+   "name": "Act I The AI Prophecy",
+   "sigma": 3.39,
+   "from_btc_pct": 1,
+   "verdict": "Oversold",
+   "file": "ACT.png"
   },
   {
    "symbol": "APE",
@@ -27,12 +35,12 @@
    "file": "BFUSD.png"
   },
   {
-   "symbol": "ACT",
-   "name": "Act I The AI Prophecy",
-   "sigma": 2.53,
-   "from_btc_pct": 1,
-   "verdict": "Oversold",
-   "file": "ACT.png"
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "sigma": 2.52,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "ALGO.png"
   },
   {
    "symbol": "KORUB",
