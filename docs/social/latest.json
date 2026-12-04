@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T08:01:04.571141+00:00",
+ "generated_at": "2026-12-04T08:15:56.018546+00:00",
  "assets": [
   {
    "symbol": "BIGTIME",
@@ -9,6 +9,14 @@
    "from_btc_pct": 4,
    "verdict": "Neutral",
    "file": "BIGTIME.png"
+  },
+  {
+   "symbol": "ACT",
+   "name": "Act I The AI Prophecy",
+   "sigma": 3.77,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "ACT.png"
   },
   {
    "symbol": "KORUB",
