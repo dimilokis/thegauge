@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T23:01:03.899510+00:00",
+ "generated_at": "2026-12-04T23:16:01.408356+00:00",
  "assets": [
   {
    "symbol": "APE",
@@ -67,6 +67,14 @@
    "file": "TRUMP.png"
   },
   {
+   "symbol": "MOVE",
+   "name": "Movement",
+   "sigma": 3.03,
+   "from_btc_pct": 26,
+   "verdict": "Oversold",
+   "file": "MOVE.png"
+  },
+  {
    "symbol": "ICP",
    "name": "Internet Computer",
    "sigma": 2.82,
@@ -89,14 +97,6 @@
    "from_btc_pct": 16,
    "verdict": "Oversold",
    "file": "ZK.png"
-  },
-  {
-   "symbol": "KORUB",
-   "name": "South Korea Bull 3X ETF (bStocks Tokenized ETF)",
-   "sigma": 2.72,
-   "from_btc_pct": 20,
-   "verdict": "Neutral",
-   "file": "KORUB.png"
   }
  ]
 }
