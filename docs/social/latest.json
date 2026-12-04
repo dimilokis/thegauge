@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T09:01:01.066483+00:00",
+ "generated_at": "2026-12-04T09:15:58.008530+00:00",
  "assets": [
   {
    "symbol": "BIGTIME",
@@ -17,6 +17,14 @@
    "from_btc_pct": 1,
    "verdict": "Oversold",
    "file": "ACT.png"
+  },
+  {
+   "symbol": "APE",
+   "name": "ApeCoin",
+   "sigma": 2.76,
+   "from_btc_pct": 30,
+   "verdict": "Oversold",
+   "file": "APE.png"
   },
   {
    "symbol": "KORUB",
