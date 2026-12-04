@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T20:01:04.963306+00:00",
+ "generated_at": "2026-12-04T20:15:58.594836+00:00",
  "assets": [
   {
    "symbol": "ACT",
@@ -9,6 +9,14 @@
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "ACT.png"
+  },
+  {
+   "symbol": "MITO",
+   "name": "Mitosis",
+   "sigma": 3.46,
+   "from_btc_pct": 0,
+   "verdict": "Oversold",
+   "file": "MITO.png"
   },
   {
    "symbol": "APE",
@@ -89,14 +97,6 @@
    "from_btc_pct": 13,
    "verdict": "Neutral",
    "file": "KORUB.png"
-  },
-  {
-   "symbol": "FF",
-   "name": "Falcon Finance",
-   "sigma": 2.5,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "FF.png"
   }
  ]
 }
