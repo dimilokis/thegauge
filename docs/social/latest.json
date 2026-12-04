@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T07:26:19.942775+00:00",
+ "generated_at": "2026-12-04T08:01:04.571141+00:00",
  "assets": [
   {
    "symbol": "BIGTIME",
@@ -13,8 +13,8 @@
   {
    "symbol": "KORUB",
    "name": "South Korea Bull 3X ETF (bStocks Tokenized ETF)",
-   "sigma": 2.52,
-   "from_btc_pct": 12,
+   "sigma": 2.5,
+   "from_btc_pct": 13,
    "verdict": "Neutral",
    "file": "KORUB.png"
   }
