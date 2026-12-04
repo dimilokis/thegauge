@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T09:15:58.008530+00:00",
+ "generated_at": "2026-12-04T09:45:50.362329+00:00",
  "assets": [
   {
    "symbol": "BIGTIME",
@@ -25,6 +25,14 @@
    "from_btc_pct": 30,
    "verdict": "Oversold",
    "file": "APE.png"
+  },
+  {
+   "symbol": "BFUSD",
+   "name": "BFUSD",
+   "sigma": 2.73,
+   "from_btc_pct": 8,
+   "verdict": "Strong Uptrend",
+   "file": "BFUSD.png"
   },
   {
    "symbol": "KORUB",
