@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T22:45:52.456162+00:00",
+ "generated_at": "2026-12-04T23:01:03.899510+00:00",
  "assets": [
   {
    "symbol": "APE",
@@ -19,12 +19,52 @@
    "file": "ACT.png"
   },
   {
+   "symbol": "VANA",
+   "name": "Vana",
+   "sigma": 3.67,
+   "from_btc_pct": 28,
+   "verdict": "Oversold",
+   "file": "VANA.png"
+  },
+  {
+   "symbol": "PEPE",
+   "name": "Pepe",
+   "sigma": 3.59,
+   "from_btc_pct": 23,
+   "verdict": "Oversold",
+   "file": "PEPE.png"
+  },
+  {
    "symbol": "MITO",
    "name": "Mitosis",
    "sigma": 3.46,
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "MITO.png"
+  },
+  {
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "sigma": 3.36,
+   "from_btc_pct": 29,
+   "verdict": "Oversold",
+   "file": "JUP.png"
+  },
+  {
+   "symbol": "INJ",
+   "name": "Injective",
+   "sigma": 3.21,
+   "from_btc_pct": 17,
+   "verdict": "Oversold",
+   "file": "INJ.png"
+  },
+  {
+   "symbol": "TRUMP",
+   "name": "Official Trump",
+   "sigma": 3.04,
+   "from_btc_pct": 19,
+   "verdict": "Oversold",
+   "file": "TRUMP.png"
   },
   {
    "symbol": "ICP",
@@ -51,52 +91,12 @@
    "file": "ZK.png"
   },
   {
-   "symbol": "VANA",
-   "name": "Vana",
+   "symbol": "KORUB",
+   "name": "South Korea Bull 3X ETF (bStocks Tokenized ETF)",
    "sigma": 2.72,
-   "from_btc_pct": 23,
-   "verdict": "Oversold",
-   "file": "VANA.png"
-  },
-  {
-   "symbol": "SKY",
-   "name": "Sky",
-   "sigma": 2.65,
-   "from_btc_pct": 21,
+   "from_btc_pct": 20,
    "verdict": "Neutral",
-   "file": "SKY.png"
-  },
-  {
-   "symbol": "WLFI",
-   "name": "World Liberty Financial",
-   "sigma": 2.65,
-   "from_btc_pct": 4,
-   "verdict": "Oversold",
-   "file": "WLFI.png"
-  },
-  {
-   "symbol": "BIGTIME",
-   "name": "Big Time",
-   "sigma": 2.63,
-   "from_btc_pct": 1,
-   "verdict": "Oversold",
-   "file": "BIGTIME.png"
-  },
-  {
-   "symbol": "GRAM",
-   "name": "Gram (prev. Toncoin)",
-   "sigma": 2.6,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "GRAM.png"
-  },
-  {
-   "symbol": "ALGO",
-   "name": "Algorand",
-   "sigma": 2.52,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "ALGO.png"
+   "file": "KORUB.png"
   }
  ]
 }
