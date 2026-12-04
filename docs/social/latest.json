@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T21:15:54.057317+00:00",
+ "generated_at": "2026-12-04T21:30:57.785937+00:00",
  "assets": [
   {
    "symbol": "APE",
@@ -35,6 +35,22 @@
    "file": "BFUSD.png"
   },
   {
+   "symbol": "ZK",
+   "name": "ZKsync",
+   "sigma": 2.73,
+   "from_btc_pct": 16,
+   "verdict": "Oversold",
+   "file": "ZK.png"
+  },
+  {
+   "symbol": "VANA",
+   "name": "Vana",
+   "sigma": 2.72,
+   "from_btc_pct": 23,
+   "verdict": "Oversold",
+   "file": "VANA.png"
+  },
+  {
    "symbol": "SKY",
    "name": "Sky",
    "sigma": 2.65,
@@ -51,28 +67,12 @@
    "file": "WLFI.png"
   },
   {
-   "symbol": "ZK",
-   "name": "ZKsync",
-   "sigma": 2.62,
-   "from_btc_pct": 13,
-   "verdict": "Oversold",
-   "file": "ZK.png"
-  },
-  {
    "symbol": "GRAM",
    "name": "Gram (prev. Toncoin)",
    "sigma": 2.6,
    "from_btc_pct": 40,
    "verdict": "Oversold",
    "file": "GRAM.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 2.59,
-   "from_btc_pct": 22,
-   "verdict": "Oversold",
-   "file": "VANA.png"
   },
   {
    "symbol": "ALGO",
