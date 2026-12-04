@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T19:45:56.920124+00:00",
+ "generated_at": "2026-12-04T20:01:04.963306+00:00",
  "assets": [
   {
    "symbol": "ACT",
@@ -27,20 +27,20 @@
    "file": "BFUSD.png"
   },
   {
-   "symbol": "ZK",
-   "name": "ZKsync",
-   "sigma": 2.66,
-   "from_btc_pct": 8,
-   "verdict": "Oversold",
-   "file": "ZK.png"
-  },
-  {
    "symbol": "SKY",
    "name": "Sky",
    "sigma": 2.65,
    "from_btc_pct": 21,
    "verdict": "Neutral",
    "file": "SKY.png"
+  },
+  {
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "sigma": 2.65,
+   "from_btc_pct": 4,
+   "verdict": "Oversold",
+   "file": "WLFI.png"
   },
   {
    "symbol": "BIGTIME",
@@ -51,6 +51,14 @@
    "file": "BIGTIME.png"
   },
   {
+   "symbol": "ZK",
+   "name": "ZKsync",
+   "sigma": 2.62,
+   "from_btc_pct": 13,
+   "verdict": "Oversold",
+   "file": "ZK.png"
+  },
+  {
    "symbol": "GRAM",
    "name": "Gram (prev. Toncoin)",
    "sigma": 2.6,
@@ -59,20 +67,20 @@
    "file": "GRAM.png"
   },
   {
+   "symbol": "VANA",
+   "name": "Vana",
+   "sigma": 2.59,
+   "from_btc_pct": 22,
+   "verdict": "Oversold",
+   "file": "VANA.png"
+  },
+  {
    "symbol": "ALGO",
    "name": "Algorand",
    "sigma": 2.52,
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "ALGO.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 2.51,
-   "from_btc_pct": 21,
-   "verdict": "Oversold",
-   "file": "VANA.png"
   },
   {
    "symbol": "KORUB",
