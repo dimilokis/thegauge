@@ -1,15 +1,7 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T17:45:56.639055+00:00",
+ "generated_at": "2026-12-04T18:16:01.807326+00:00",
  "assets": [
-  {
-   "symbol": "ACT",
-   "name": "Act I The AI Prophecy",
-   "sigma": 3.39,
-   "from_btc_pct": 1,
-   "verdict": "Oversold",
-   "file": "ACT.png"
-  },
   {
    "symbol": "BIGTIME",
    "name": "Big Time",
@@ -17,6 +9,14 @@
    "from_btc_pct": 4,
    "verdict": "Oversold",
    "file": "BIGTIME.png"
+  },
+  {
+   "symbol": "ACT",
+   "name": "Act I The AI Prophecy",
+   "sigma": 2.77,
+   "from_btc_pct": 0,
+   "verdict": "Oversold",
+   "file": "ACT.png"
   },
   {
    "symbol": "APE",
@@ -41,6 +41,14 @@
    "from_btc_pct": 8,
    "verdict": "Oversold",
    "file": "ZK.png"
+  },
+  {
+   "symbol": "GRAM",
+   "name": "Gram (prev. Toncoin)",
+   "sigma": 2.6,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "GRAM.png"
   },
   {
    "symbol": "ALGO",
