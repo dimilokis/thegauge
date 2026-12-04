@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T23:16:01.408356+00:00",
+ "generated_at": "2026-12-04T23:30:59.071006+00:00",
  "assets": [
   {
    "symbol": "APE",
@@ -83,20 +83,20 @@
    "file": "ICP.png"
   },
   {
-   "symbol": "BFUSD",
-   "name": "BFUSD",
-   "sigma": 2.73,
-   "from_btc_pct": 8,
-   "verdict": "Strong Uptrend",
-   "file": "BFUSD.png"
+   "symbol": "MARSCOIN",
+   "name": "MarsCoin",
+   "sigma": 2.82,
+   "from_btc_pct": 39,
+   "verdict": "Neutral",
+   "file": "MARSCOIN.png"
   },
   {
-   "symbol": "ZK",
-   "name": "ZKsync",
-   "sigma": 2.73,
-   "from_btc_pct": 16,
+   "symbol": "S",
+   "name": "Sonic",
+   "sigma": 2.74,
+   "from_btc_pct": 40,
    "verdict": "Oversold",
-   "file": "ZK.png"
+   "file": "S.png"
   }
  ]
 }
