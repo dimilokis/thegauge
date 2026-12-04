@@ -435,6 +435,10 @@
   "icon": "https://coin-images.coingecko.com/coins/images/31274/large/token.png?1715826754",
   "name": "CYBER"
  },
+ "CYPHB": {
+  "icon": "https://coin-images.coingecko.com/coins/images/102178975/large/CYPHB.jpg",
+  "name": "Cypherpunk Technologies (bStocks Tokenized Stock)"
+ },
  "DASH": {
   "icon": "https://coin-images.coingecko.com/coins/images/19/large/dash-logo.png?1696501423",
   "name": "Dash"
