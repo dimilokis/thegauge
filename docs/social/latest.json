@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T16:15:56.475122+00:00",
+ "generated_at": "2026-12-04T17:45:56.639055+00:00",
  "assets": [
   {
    "symbol": "ACT",
@@ -35,20 +35,20 @@
    "file": "BFUSD.png"
   },
   {
+   "symbol": "ZK",
+   "name": "ZKsync",
+   "sigma": 2.66,
+   "from_btc_pct": 8,
+   "verdict": "Oversold",
+   "file": "ZK.png"
+  },
+  {
    "symbol": "ALGO",
    "name": "Algorand",
    "sigma": 2.52,
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "ALGO.png"
-  },
-  {
-   "symbol": "ZK",
-   "name": "ZKsync",
-   "sigma": 2.51,
-   "from_btc_pct": 5,
-   "verdict": "Oversold",
-   "file": "ZK.png"
   },
   {
    "symbol": "KORUB",
