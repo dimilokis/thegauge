@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T11:30:54.528726+00:00",
+ "generated_at": "2026-12-04T11:45:50.956139+00:00",
  "assets": [
   {
    "symbol": "BIGTIME",
@@ -41,6 +41,14 @@
    "from_btc_pct": 13,
    "verdict": "Neutral",
    "file": "KORUB.png"
+  },
+  {
+   "symbol": "FF",
+   "name": "Falcon Finance",
+   "sigma": 2.5,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "FF.png"
   }
  ]
 }
