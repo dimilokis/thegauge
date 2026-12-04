@@ -1,7 +1,15 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T20:15:58.594836+00:00",
+ "generated_at": "2026-12-04T21:01:01.774348+00:00",
  "assets": [
+  {
+   "symbol": "APE",
+   "name": "ApeCoin",
+   "sigma": 4.4,
+   "from_btc_pct": 38,
+   "verdict": "Oversold",
+   "file": "APE.png"
+  },
   {
    "symbol": "ACT",
    "name": "Act I The AI Prophecy",
@@ -17,14 +25,6 @@
    "from_btc_pct": 0,
    "verdict": "Oversold",
    "file": "MITO.png"
-  },
-  {
-   "symbol": "APE",
-   "name": "ApeCoin",
-   "sigma": 2.76,
-   "from_btc_pct": 30,
-   "verdict": "Oversold",
-   "file": "APE.png"
   },
   {
    "symbol": "BFUSD",
@@ -49,14 +49,6 @@
    "from_btc_pct": 4,
    "verdict": "Oversold",
    "file": "WLFI.png"
-  },
-  {
-   "symbol": "BIGTIME",
-   "name": "Big Time",
-   "sigma": 2.63,
-   "from_btc_pct": 2,
-   "verdict": "Oversold",
-   "file": "BIGTIME.png"
   },
   {
    "symbol": "ZK",
@@ -89,6 +81,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "ALGO.png"
+  },
+  {
+   "symbol": "BIGTIME",
+   "name": "Big Time",
+   "sigma": 2.51,
+   "from_btc_pct": 1,
+   "verdict": "Oversold",
+   "file": "BIGTIME.png"
   },
   {
    "symbol": "KORUB",
