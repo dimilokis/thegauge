@@ -1,102 +1,14 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T23:31:06.822385+00:00",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T06:31:35.183831+00:00",
  "assets": [
   {
-   "symbol": "ALLO",
-   "name": "Allora",
-   "sigma": 4.93,
+   "symbol": "BIGTIME",
+   "name": "Big Time",
+   "sigma": 5.24,
    "from_btc_pct": 4,
-   "verdict": "Oversold",
-   "file": "ALLO.png"
-  },
-  {
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "sigma": 3.43,
-   "from_btc_pct": 0,
    "verdict": "Neutral",
-   "file": "ZEC.png"
-  },
-  {
-   "symbol": "ASTER",
-   "name": "Aster",
-   "sigma": 3.15,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "ASTER.png"
-  },
-  {
-   "symbol": "ZRO",
-   "name": "LayerZero",
-   "sigma": 2.97,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "ZRO.png"
-  },
-  {
-   "symbol": "ALGO",
-   "name": "Algorand",
-   "sigma": 2.86,
-   "from_btc_pct": 28,
-   "verdict": "Neutral",
-   "file": "ALGO.png"
-  },
-  {
-   "symbol": "SNXXB",
-   "name": "Tradr 2X Long SNDK ETF (bStocks Tokenized ETF)",
-   "sigma": 2.82,
-   "from_btc_pct": 6,
-   "verdict": "Neutral",
-   "file": "SNXXB.png"
-  },
-  {
-   "symbol": "STRK",
-   "name": "Starknet",
-   "sigma": 2.67,
-   "from_btc_pct": 5,
-   "verdict": "Neutral",
-   "file": "STRK.png"
-  },
-  {
-   "symbol": "DOGS",
-   "name": "Dogs",
-   "sigma": 2.64,
-   "from_btc_pct": 18,
-   "verdict": "Oversold",
-   "file": "DOGS.png"
-  },
-  {
-   "symbol": "CKB",
-   "name": "Nervos Network",
-   "sigma": 2.64,
-   "from_btc_pct": 1,
-   "verdict": "Neutral",
-   "file": "CKB.png"
-  },
-  {
-   "symbol": "JST",
-   "name": "JUST",
-   "sigma": 2.62,
-   "from_btc_pct": 7,
-   "verdict": "Neutral",
-   "file": "JST.png"
-  },
-  {
-   "symbol": "PNUT",
-   "name": "Peanut the Squirrel",
-   "sigma": 2.6,
-   "from_btc_pct": 38,
-   "verdict": "Oversold",
-   "file": "PNUT.png"
-  },
-  {
-   "symbol": "SAHARA",
-   "name": "Sahara AI",
-   "sigma": 2.54,
-   "from_btc_pct": 14,
-   "verdict": "Oversold",
-   "file": "SAHARA.png"
+   "file": "BIGTIME.png"
   }
  ]
 }
