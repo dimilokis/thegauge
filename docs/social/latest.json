@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T07:15:55.730867+00:00",
+ "generated_at": "2026-12-05T08:01:01.048496+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -41,6 +41,14 @@
    "from_btc_pct": 21,
    "verdict": "Neutral",
    "file": "\u5e01\u5b89\u4eba\u751f.png"
+  },
+  {
+   "symbol": "MEME",
+   "name": "Memecoin",
+   "sigma": 2.54,
+   "from_btc_pct": 9,
+   "verdict": "Neutral",
+   "file": "MEME.png"
   },
   {
    "symbol": "CKB",
