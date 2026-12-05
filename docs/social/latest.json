@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T06:45:56.008690+00:00",
+ "generated_at": "2026-12-05T07:01:09.002439+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -19,10 +19,18 @@
    "file": "ACT.png"
   },
   {
+   "symbol": "EUL",
+   "name": "Euler",
+   "sigma": 2.6,
+   "from_btc_pct": 8,
+   "verdict": "Neutral",
+   "file": "EUL.png"
+  },
+  {
    "symbol": "\u5e01\u5b89\u4eba\u751f",
    "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-   "sigma": 2.59,
-   "from_btc_pct": 20,
+   "sigma": 2.56,
+   "from_btc_pct": 21,
    "verdict": "Neutral",
    "file": "\u5e01\u5b89\u4eba\u751f.png"
   },
