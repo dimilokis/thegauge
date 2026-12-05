@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:01:02.309606+00:00",
+ "generated_at": "2026-12-05T09:15:56.077561+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -57,6 +57,14 @@
    "from_btc_pct": 8,
    "verdict": "Neutral",
    "file": "EUL.png"
+  },
+  {
+   "symbol": "MITO",
+   "name": "Mitosis",
+   "sigma": 2.56,
+   "from_btc_pct": 9,
+   "verdict": "Oversold",
+   "file": "MITO.png"
   }
  ]
 }
