@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T08:15:55.375081+00:00",
+ "generated_at": "2026-12-05T08:30:55.181647+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -27,6 +27,14 @@
    "file": "\u5e01\u5b89\u4eba\u751f.png"
   },
   {
+   "symbol": "MEME",
+   "name": "Memecoin",
+   "sigma": 2.75,
+   "from_btc_pct": 10,
+   "verdict": "Neutral",
+   "file": "MEME.png"
+  },
+  {
    "symbol": "ACT",
    "name": "Act I The AI Prophecy",
    "sigma": 2.69,
@@ -41,14 +49,6 @@
    "from_btc_pct": 8,
    "verdict": "Neutral",
    "file": "EUL.png"
-  },
-  {
-   "symbol": "MEME",
-   "name": "Memecoin",
-   "sigma": 2.54,
-   "from_btc_pct": 9,
-   "verdict": "Neutral",
-   "file": "MEME.png"
   },
   {
    "symbol": "CKB",
