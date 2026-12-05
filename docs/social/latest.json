@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:30:58.207965+00:00",
+ "generated_at": "2026-12-05T09:45:52.819061+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -13,10 +13,18 @@
   {
    "symbol": "VANA",
    "name": "Vana",
-   "sigma": 4.71,
-   "from_btc_pct": 22,
+   "sigma": 3.88,
+   "from_btc_pct": 21,
    "verdict": "Oversold",
    "file": "VANA.png"
+  },
+  {
+   "symbol": "MITO",
+   "name": "Mitosis",
+   "sigma": 3.78,
+   "from_btc_pct": 6,
+   "verdict": "Oversold",
+   "file": "MITO.png"
   },
   {
    "symbol": "\u5e01\u5b89\u4eba\u751f",
@@ -33,14 +41,6 @@
    "from_btc_pct": 8,
    "verdict": "Neutral",
    "file": "MEME.png"
-  },
-  {
-   "symbol": "CKB",
-   "name": "Nervos Network",
-   "sigma": 2.71,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "CKB.png"
   },
   {
    "symbol": "ACT",
@@ -67,12 +67,12 @@
    "file": "EUL.png"
   },
   {
-   "symbol": "MITO",
-   "name": "Mitosis",
-   "sigma": 2.56,
-   "from_btc_pct": 9,
-   "verdict": "Oversold",
-   "file": "MITO.png"
+   "symbol": "CKB",
+   "name": "Nervos Network",
+   "sigma": 2.53,
+   "from_btc_pct": 1,
+   "verdict": "Neutral",
+   "file": "CKB.png"
   }
  ]
 }
