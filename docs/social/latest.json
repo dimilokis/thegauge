@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T08:01:01.048496+00:00",
+ "generated_at": "2026-12-05T08:15:55.375081+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -19,6 +19,14 @@
    "file": "VANA.png"
   },
   {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "sigma": 2.78,
+   "from_btc_pct": 21,
+   "verdict": "Neutral",
+   "file": "\u5e01\u5b89\u4eba\u751f.png"
+  },
+  {
    "symbol": "ACT",
    "name": "Act I The AI Prophecy",
    "sigma": 2.69,
@@ -33,14 +41,6 @@
    "from_btc_pct": 8,
    "verdict": "Neutral",
    "file": "EUL.png"
-  },
-  {
-   "symbol": "\u5e01\u5b89\u4eba\u751f",
-   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-   "sigma": 2.56,
-   "from_btc_pct": 21,
-   "verdict": "Neutral",
-   "file": "\u5e01\u5b89\u4eba\u751f.png"
   },
   {
    "symbol": "MEME",
