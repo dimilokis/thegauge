@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T21:30:59.373543+00:00",
+ "generated_at": "2026-12-05T21:52:31.748929+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -33,6 +33,14 @@
    "from_btc_pct": 7,
    "verdict": "Oversold",
    "file": "KAVA.png"
+  },
+  {
+   "symbol": "MEGA",
+   "name": "MegaETH",
+   "sigma": 3.24,
+   "from_btc_pct": 6,
+   "verdict": "Neutral",
+   "file": "MEGA.png"
   },
   {
    "symbol": "BFUSD",
@@ -89,14 +97,6 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "ZEC.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 2.62,
-   "from_btc_pct": 19,
-   "verdict": "Oversold",
-   "file": "VANA.png"
   }
  ]
 }
