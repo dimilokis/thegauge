@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T19:45:56.891271+00:00",
+ "generated_at": "2026-12-05T20:01:04.981373+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -94,7 +94,7 @@
    "symbol": "VANA",
    "name": "Vana",
    "sigma": 2.62,
-   "from_btc_pct": 20,
+   "from_btc_pct": 19,
    "verdict": "Oversold",
    "file": "VANA.png"
   }
