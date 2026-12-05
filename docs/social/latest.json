@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T12:30:58.009781+00:00",
+ "generated_at": "2026-12-05T12:45:53.227452+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -9,14 +9,6 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "COMP.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 3.88,
-   "from_btc_pct": 21,
-   "verdict": "Oversold",
-   "file": "VANA.png"
   },
   {
    "symbol": "BFUSD",
@@ -49,6 +41,14 @@
    "from_btc_pct": 21,
    "verdict": "Neutral",
    "file": "\u5e01\u5b89\u4eba\u751f.png"
+  },
+  {
+   "symbol": "VANA",
+   "name": "Vana",
+   "sigma": 2.77,
+   "from_btc_pct": 15,
+   "verdict": "Oversold",
+   "file": "VANA.png"
   },
   {
    "symbol": "CKB",
