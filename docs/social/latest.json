@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T19:15:54.488158+00:00",
+ "generated_at": "2026-12-05T19:45:56.891271+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -33,14 +33,6 @@
    "from_btc_pct": 7,
    "verdict": "Oversold",
    "file": "KAVA.png"
-  },
-  {
-   "symbol": "BFUSD",
-   "name": "BFUSD",
-   "sigma": 3.22,
-   "from_btc_pct": 2,
-   "verdict": "Strong Uptrend",
-   "file": "BFUSD.png"
   },
   {
    "symbol": "GRAM",
@@ -89,6 +81,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "ZEC.png"
+  },
+  {
+   "symbol": "BFUSD",
+   "name": "BFUSD",
+   "sigma": 2.64,
+   "from_btc_pct": 1,
+   "verdict": "Strong Uptrend",
+   "file": "BFUSD.png"
   },
   {
    "symbol": "VANA",
