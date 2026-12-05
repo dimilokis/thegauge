@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T18:45:57.925532+00:00",
+ "generated_at": "2026-12-05T19:01:06.739973+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -19,14 +19,6 @@
    "file": "ZK.png"
   },
   {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 3.98,
-   "from_btc_pct": 14,
-   "verdict": "Oversold",
-   "file": "VANA.png"
-  },
-  {
    "symbol": "MITO",
    "name": "Mitosis",
    "sigma": 3.78,
@@ -41,6 +33,14 @@
    "from_btc_pct": 7,
    "verdict": "Oversold",
    "file": "KAVA.png"
+  },
+  {
+   "symbol": "BFUSD",
+   "name": "BFUSD",
+   "sigma": 3.22,
+   "from_btc_pct": 2,
+   "verdict": "Strong Uptrend",
+   "file": "BFUSD.png"
   },
   {
    "symbol": "GRAM",
@@ -91,12 +91,12 @@
    "file": "ZEC.png"
   },
   {
-   "symbol": "\u5e01\u5b89\u4eba\u751f",
-   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-   "sigma": 2.78,
-   "from_btc_pct": 21,
-   "verdict": "Neutral",
-   "file": "\u5e01\u5b89\u4eba\u751f.png"
+   "symbol": "VANA",
+   "name": "Vana",
+   "sigma": 2.62,
+   "from_btc_pct": 20,
+   "verdict": "Oversold",
+   "file": "VANA.png"
   }
  ]
 }
