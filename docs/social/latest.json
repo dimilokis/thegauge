@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T10:31:00.633250+00:00",
+ "generated_at": "2026-12-05T10:45:48.724858+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -35,12 +35,12 @@
    "file": "\u5e01\u5b89\u4eba\u751f.png"
   },
   {
-   "symbol": "MEME",
-   "name": "Memecoin",
-   "sigma": 2.77,
-   "from_btc_pct": 8,
+   "symbol": "CKB",
+   "name": "Nervos Network",
+   "sigma": 2.75,
+   "from_btc_pct": 1,
    "verdict": "Neutral",
-   "file": "MEME.png"
+   "file": "CKB.png"
   },
   {
    "symbol": "ACT",
@@ -67,12 +67,12 @@
    "file": "EUL.png"
   },
   {
-   "symbol": "CKB",
-   "name": "Nervos Network",
-   "sigma": 2.53,
-   "from_btc_pct": 1,
+   "symbol": "MEME",
+   "name": "Memecoin",
+   "sigma": 2.6,
+   "from_btc_pct": 8,
    "verdict": "Neutral",
-   "file": "CKB.png"
+   "file": "MEME.png"
   }
  ]
 }
