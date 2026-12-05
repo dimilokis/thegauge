@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T12:45:53.227452+00:00",
+ "generated_at": "2026-12-05T13:01:01.096525+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -25,6 +25,14 @@
    "from_btc_pct": 6,
    "verdict": "Oversold",
    "file": "MITO.png"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "sigma": 3.06,
+   "from_btc_pct": 36,
+   "verdict": "Oversold",
+   "file": "HYPE.png"
   },
   {
    "symbol": "MORPHO",
@@ -59,12 +67,12 @@
    "file": "CKB.png"
   },
   {
-   "symbol": "HYPE",
-   "name": "Hyperliquid",
-   "sigma": 2.74,
-   "from_btc_pct": 34,
-   "verdict": "Oversold",
-   "file": "HYPE.png"
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "sigma": 2.73,
+   "from_btc_pct": 1,
+   "verdict": "Neutral",
+   "file": "ZEC.png"
   },
   {
    "symbol": "ACT",
