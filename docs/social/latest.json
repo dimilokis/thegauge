@@ -1,102 +1,14 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-05T02:30:57.369557+00:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T03:01:06.303860+00:00",
  "assets": [
   {
    "symbol": "COMP",
    "name": "Compound",
-   "sigma": 6.48,
-   "from_btc_pct": 33,
-   "verdict": "Oversold",
-   "file": "COMP.png"
-  },
-  {
-   "symbol": "APE",
-   "name": "ApeCoin",
-   "sigma": 4.4,
+   "sigma": 6.23,
    "from_btc_pct": 38,
    "verdict": "Oversold",
-   "file": "APE.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 3.67,
-   "from_btc_pct": 28,
-   "verdict": "Oversold",
-   "file": "VANA.png"
-  },
-  {
-   "symbol": "PEPE",
-   "name": "Pepe",
-   "sigma": 3.59,
-   "from_btc_pct": 23,
-   "verdict": "Oversold",
-   "file": "PEPE.png"
-  },
-  {
-   "symbol": "MITO",
-   "name": "Mitosis",
-   "sigma": 3.46,
-   "from_btc_pct": 0,
-   "verdict": "Oversold",
-   "file": "MITO.png"
-  },
-  {
-   "symbol": "JUP",
-   "name": "Jupiter",
-   "sigma": 3.36,
-   "from_btc_pct": 29,
-   "verdict": "Oversold",
-   "file": "JUP.png"
-  },
-  {
-   "symbol": "INJ",
-   "name": "Injective",
-   "sigma": 3.21,
-   "from_btc_pct": 17,
-   "verdict": "Oversold",
-   "file": "INJ.png"
-  },
-  {
-   "symbol": "TRUMP",
-   "name": "Official Trump",
-   "sigma": 3.04,
-   "from_btc_pct": 19,
-   "verdict": "Oversold",
-   "file": "TRUMP.png"
-  },
-  {
-   "symbol": "MOVE",
-   "name": "Movement",
-   "sigma": 3.03,
-   "from_btc_pct": 26,
-   "verdict": "Oversold",
-   "file": "MOVE.png"
-  },
-  {
-   "symbol": "ACT",
-   "name": "Act I The AI Prophecy",
-   "sigma": 3.0,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "ACT.png"
-  },
-  {
-   "symbol": "ICP",
-   "name": "Internet Computer",
-   "sigma": 2.82,
-   "from_btc_pct": 35,
-   "verdict": "Oversold",
-   "file": "ICP.png"
-  },
-  {
-   "symbol": "MARSCOIN",
-   "name": "MarsCoin",
-   "sigma": 2.82,
-   "from_btc_pct": 39,
-   "verdict": "Neutral",
-   "file": "MARSCOIN.png"
+   "file": "COMP.png"
   }
  ]
 }
