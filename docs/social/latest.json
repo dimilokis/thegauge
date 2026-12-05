@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T17:45:54.301730+00:00",
+ "generated_at": "2026-12-05T18:01:01.316941+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -35,6 +35,14 @@
    "file": "MITO.png"
   },
   {
+   "symbol": "KAVA",
+   "name": "Kava",
+   "sigma": 3.28,
+   "from_btc_pct": 7,
+   "verdict": "Oversold",
+   "file": "KAVA.png"
+  },
+  {
    "symbol": "STRK",
    "name": "Starknet",
    "sigma": 3.07,
@@ -57,14 +65,6 @@
    "from_btc_pct": 18,
    "verdict": "Strong Uptrend",
    "file": "ALGO.png"
-  },
-  {
-   "symbol": "KAVA",
-   "name": "Kava",
-   "sigma": 2.94,
-   "from_btc_pct": 9,
-   "verdict": "Oversold",
-   "file": "KAVA.png"
   },
   {
    "symbol": "MORPHO",
