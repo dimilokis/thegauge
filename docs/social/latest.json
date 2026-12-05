@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T14:45:55.759981+00:00",
+ "generated_at": "2026-12-05T15:01:05.178589+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -9,6 +9,14 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "COMP.png"
+  },
+  {
+   "symbol": "VANA",
+   "name": "Vana",
+   "sigma": 3.98,
+   "from_btc_pct": 14,
+   "verdict": "Oversold",
+   "file": "VANA.png"
   },
   {
    "symbol": "MITO",
@@ -33,14 +41,6 @@
    "from_btc_pct": 36,
    "verdict": "Oversold",
    "file": "HYPE.png"
-  },
-  {
-   "symbol": "VANA",
-   "name": "Vana",
-   "sigma": 2.86,
-   "from_btc_pct": 17,
-   "verdict": "Oversold",
-   "file": "VANA.png"
   },
   {
    "symbol": "MORPHO",
