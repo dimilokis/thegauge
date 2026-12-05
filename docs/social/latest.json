@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T15:01:05.178589+00:00",
+ "generated_at": "2026-12-05T16:01:00.065836+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -41,6 +41,14 @@
    "from_btc_pct": 36,
    "verdict": "Oversold",
    "file": "HYPE.png"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "sigma": 3.03,
+   "from_btc_pct": 18,
+   "verdict": "Strong Uptrend",
+   "file": "ALGO.png"
   },
   {
    "symbol": "MORPHO",
@@ -86,17 +94,9 @@
    "symbol": "BFUSD",
    "name": "BFUSD",
    "sigma": 2.64,
-   "from_btc_pct": 0,
+   "from_btc_pct": 1,
    "verdict": "Strong Uptrend",
    "file": "BFUSD.png"
-  },
-  {
-   "symbol": "EUL",
-   "name": "Euler",
-   "sigma": 2.6,
-   "from_btc_pct": 8,
-   "verdict": "Neutral",
-   "file": "EUL.png"
   }
  ]
 }
