@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T18:30:58.380470+00:00",
+ "generated_at": "2026-12-05T18:45:57.925532+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -41,6 +41,14 @@
    "from_btc_pct": 7,
    "verdict": "Oversold",
    "file": "KAVA.png"
+  },
+  {
+   "symbol": "GRAM",
+   "name": "Gram (prev. Toncoin)",
+   "sigma": 3.19,
+   "from_btc_pct": 38,
+   "verdict": "Neutral",
+   "file": "GRAM.png"
   },
   {
    "symbol": "STRK",
@@ -89,14 +97,6 @@
    "from_btc_pct": 21,
    "verdict": "Neutral",
    "file": "\u5e01\u5b89\u4eba\u751f.png"
-  },
-  {
-   "symbol": "CKB",
-   "name": "Nervos Network",
-   "sigma": 2.75,
-   "from_btc_pct": 5,
-   "verdict": "Neutral",
-   "file": "CKB.png"
   }
  ]
 }
