@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:45:52.819061+00:00",
+ "generated_at": "2026-12-05T10:31:00.633250+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -54,7 +54,7 @@
    "symbol": "BFUSD",
    "name": "BFUSD",
    "sigma": 2.64,
-   "from_btc_pct": 5,
+   "from_btc_pct": 2,
    "verdict": "Strong Uptrend",
    "file": "BFUSD.png"
   },
