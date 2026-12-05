@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T13:01:01.096525+00:00",
+ "generated_at": "2026-12-05T13:30:56.334783+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -62,7 +62,7 @@
    "symbol": "CKB",
    "name": "Nervos Network",
    "sigma": 2.75,
-   "from_btc_pct": 1,
+   "from_btc_pct": 5,
    "verdict": "Neutral",
    "file": "CKB.png"
   },
