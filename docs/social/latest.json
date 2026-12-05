@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T18:01:01.316941+00:00",
+ "generated_at": "2026-12-05T18:30:58.380470+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -69,8 +69,8 @@
   {
    "symbol": "MORPHO",
    "name": "Morpho",
-   "sigma": 2.85,
-   "from_btc_pct": 26,
+   "sigma": 2.87,
+   "from_btc_pct": 22,
    "verdict": "Oversold",
    "file": "MORPHO.png"
   },
