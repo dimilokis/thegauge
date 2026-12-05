@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T03:46:00.476088+00:00",
+ "generated_at": "2026-12-05T05:01:03.637941+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -9,6 +9,14 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "COMP.png"
+  },
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "sigma": 2.72,
+   "from_btc_pct": 19,
+   "verdict": "Neutral",
+   "file": "\u5e01\u5b89\u4eba\u751f.png"
   },
   {
    "symbol": "ACT",
