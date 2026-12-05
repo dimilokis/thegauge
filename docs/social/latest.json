@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T12:15:55.951052+00:00",
+ "generated_at": "2026-12-05T12:30:58.009781+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -57,6 +57,14 @@
    "from_btc_pct": 1,
    "verdict": "Neutral",
    "file": "CKB.png"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "sigma": 2.74,
+   "from_btc_pct": 34,
+   "verdict": "Oversold",
+   "file": "HYPE.png"
   },
   {
    "symbol": "ACT",
