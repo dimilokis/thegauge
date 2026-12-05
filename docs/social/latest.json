@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T16:15:58.339692+00:00",
+ "generated_at": "2026-12-05T16:31:03.525029+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -59,6 +59,14 @@
    "file": "MORPHO.png"
   },
   {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "sigma": 2.79,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "ZEC.png"
+  },
+  {
    "symbol": "\u5e01\u5b89\u4eba\u751f",
    "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
    "sigma": 2.78,
@@ -73,14 +81,6 @@
    "from_btc_pct": 5,
    "verdict": "Neutral",
    "file": "CKB.png"
-  },
-  {
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "sigma": 2.73,
-   "from_btc_pct": 1,
-   "verdict": "Neutral",
-   "file": "ZEC.png"
   },
   {
    "symbol": "ACT",
