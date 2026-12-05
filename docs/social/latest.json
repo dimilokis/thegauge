@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T16:31:03.525029+00:00",
+ "generated_at": "2026-12-05T17:00:59.438398+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -9,6 +9,14 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "COMP.png"
+  },
+  {
+   "symbol": "ZK",
+   "name": "ZKsync",
+   "sigma": 4.73,
+   "from_btc_pct": 9,
+   "verdict": "Oversold",
+   "file": "ZK.png"
   },
   {
    "symbol": "VANA",
@@ -51,6 +59,14 @@
    "file": "ALGO.png"
   },
   {
+   "symbol": "KAVA",
+   "name": "Kava",
+   "sigma": 2.94,
+   "from_btc_pct": 9,
+   "verdict": "Oversold",
+   "file": "KAVA.png"
+  },
+  {
    "symbol": "MORPHO",
    "name": "Morpho",
    "sigma": 2.85,
@@ -81,22 +97,6 @@
    "from_btc_pct": 5,
    "verdict": "Neutral",
    "file": "CKB.png"
-  },
-  {
-   "symbol": "ACT",
-   "name": "Act I The AI Prophecy",
-   "sigma": 2.69,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "ACT.png"
-  },
-  {
-   "symbol": "BFUSD",
-   "name": "BFUSD",
-   "sigma": 2.64,
-   "from_btc_pct": 1,
-   "verdict": "Strong Uptrend",
-   "file": "BFUSD.png"
   }
  ]
 }
