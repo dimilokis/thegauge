@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T03:01:06.303860+00:00",
+ "generated_at": "2026-12-05T03:46:00.476088+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -9,6 +9,14 @@
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "COMP.png"
+  },
+  {
+   "symbol": "ACT",
+   "name": "Act I The AI Prophecy",
+   "sigma": 2.69,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "ACT.png"
   }
  ]
 }
