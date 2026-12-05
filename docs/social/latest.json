@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:15:56.077561+00:00",
+ "generated_at": "2026-12-05T09:30:58.207965+00:00",
  "assets": [
   {
    "symbol": "COMP",
@@ -29,8 +29,8 @@
   {
    "symbol": "MEME",
    "name": "Memecoin",
-   "sigma": 2.75,
-   "from_btc_pct": 10,
+   "sigma": 2.77,
+   "from_btc_pct": 8,
    "verdict": "Neutral",
    "file": "MEME.png"
   },
@@ -49,6 +49,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "ACT.png"
+  },
+  {
+   "symbol": "BFUSD",
+   "name": "BFUSD",
+   "sigma": 2.64,
+   "from_btc_pct": 5,
+   "verdict": "Strong Uptrend",
+   "file": "BFUSD.png"
   },
   {
    "symbol": "EUL",
