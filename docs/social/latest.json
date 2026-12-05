@@ -1,12 +1,12 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T17:15:55.835642+00:00",
+ "generated_at": "2026-12-05T17:45:54.301730+00:00",
  "assets": [
   {
    "symbol": "COMP",
    "name": "Compound",
-   "sigma": 6.23,
-   "from_btc_pct": 38,
+   "sigma": 4.84,
+   "from_btc_pct": 39,
    "verdict": "Oversold",
    "file": "COMP.png"
   },
