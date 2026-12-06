@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T22:30:59.482019+00:00",
+ "generated_at": "2026-12-06T23:15:51.554048+00:00",
  "assets": [
   {
    "symbol": "XEC",
@@ -17,6 +17,14 @@
    "from_btc_pct": 38,
    "verdict": "Overbought",
    "file": "ESP.png"
+  },
+  {
+   "symbol": "ACE",
+   "name": "Fusionist",
+   "sigma": 4.26,
+   "from_btc_pct": 25,
+   "verdict": "Oversold",
+   "file": "ACE.png"
   },
   {
    "symbol": "MET",
