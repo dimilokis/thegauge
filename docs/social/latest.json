@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T12:45:54.267747+00:00",
+ "generated_at": "2026-12-06T14:15:54.259392+00:00",
  "assets": [
   {
    "symbol": "XEC",
@@ -37,8 +37,8 @@
   {
    "symbol": "PROM",
    "name": "Prom",
-   "sigma": 2.56,
-   "from_btc_pct": 16,
+   "sigma": 3.08,
+   "from_btc_pct": 22,
    "verdict": "Neutral",
    "file": "PROM.png"
   }
