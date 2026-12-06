@@ -1,102 +1,14 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T22:30:59.612874+00:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T08:01:03.902286+00:00",
  "assets": [
   {
-   "symbol": "COMP",
-   "name": "Compound",
-   "sigma": 6.67,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "COMP.png"
-  },
-  {
-   "symbol": "ZK",
-   "name": "ZKsync",
-   "sigma": 4.73,
-   "from_btc_pct": 9,
-   "verdict": "Oversold",
-   "file": "ZK.png"
-  },
-  {
-   "symbol": "MITO",
-   "name": "Mitosis",
-   "sigma": 3.78,
-   "from_btc_pct": 6,
-   "verdict": "Oversold",
-   "file": "MITO.png"
-  },
-  {
-   "symbol": "KAVA",
-   "name": "Kava",
-   "sigma": 3.28,
-   "from_btc_pct": 7,
-   "verdict": "Oversold",
-   "file": "KAVA.png"
-  },
-  {
-   "symbol": "MEGA",
-   "name": "MegaETH",
-   "sigma": 3.24,
-   "from_btc_pct": 6,
+   "symbol": "PROM",
+   "name": "Prom",
+   "sigma": 2.56,
+   "from_btc_pct": 16,
    "verdict": "Neutral",
-   "file": "MEGA.png"
-  },
-  {
-   "symbol": "BFUSD",
-   "name": "BFUSD",
-   "sigma": 3.22,
-   "from_btc_pct": 1,
-   "verdict": "Strong Uptrend",
-   "file": "BFUSD.png"
-  },
-  {
-   "symbol": "GRAM",
-   "name": "Gram (prev. Toncoin)",
-   "sigma": 3.19,
-   "from_btc_pct": 38,
-   "verdict": "Neutral",
-   "file": "GRAM.png"
-  },
-  {
-   "symbol": "STRK",
-   "name": "Starknet",
-   "sigma": 3.07,
-   "from_btc_pct": 8,
-   "verdict": "Neutral",
-   "file": "STRK.png"
-  },
-  {
-   "symbol": "HYPE",
-   "name": "Hyperliquid",
-   "sigma": 3.06,
-   "from_btc_pct": 36,
-   "verdict": "Oversold",
-   "file": "HYPE.png"
-  },
-  {
-   "symbol": "ALGO",
-   "name": "Algorand",
-   "sigma": 3.03,
-   "from_btc_pct": 18,
-   "verdict": "Strong Uptrend",
-   "file": "ALGO.png"
-  },
-  {
-   "symbol": "MORPHO",
-   "name": "Morpho",
-   "sigma": 2.87,
-   "from_btc_pct": 22,
-   "verdict": "Oversold",
-   "file": "MORPHO.png"
-  },
-  {
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "sigma": 2.79,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "ZEC.png"
+   "file": "PROM.png"
   }
  ]
 }
