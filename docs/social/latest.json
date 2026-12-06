@@ -1,7 +1,15 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T08:30:57.435063+00:00",
+ "generated_at": "2026-12-06T09:15:56.897200+00:00",
  "assets": [
+  {
+   "symbol": "XEC",
+   "name": "eCash",
+   "sigma": 18.74,
+   "from_btc_pct": 22,
+   "verdict": "Neutral",
+   "file": "XEC.png"
+  },
   {
    "symbol": "XVG",
    "name": "Verge",
