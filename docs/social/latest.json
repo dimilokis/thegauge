@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T16:01:00.461103+00:00",
+ "generated_at": "2026-12-06T17:01:02.821225+00:00",
  "assets": [
   {
    "symbol": "XEC",
@@ -49,6 +49,14 @@
    "from_btc_pct": 22,
    "verdict": "Neutral",
    "file": "PROM.png"
+  },
+  {
+   "symbol": "FF",
+   "name": "Falcon Finance",
+   "sigma": 2.72,
+   "from_btc_pct": 9,
+   "verdict": "Oversold",
+   "file": "FF.png"
   }
  ]
 }
