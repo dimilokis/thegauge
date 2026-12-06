@@ -1,7 +1,15 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T08:01:03.902286+00:00",
+ "generated_at": "2026-12-06T08:30:57.435063+00:00",
  "assets": [
+  {
+   "symbol": "XVG",
+   "name": "Verge",
+   "sigma": 4.38,
+   "from_btc_pct": 30,
+   "verdict": "Oversold",
+   "file": "XVG.png"
+  },
   {
    "symbol": "PROM",
    "name": "Prom",
