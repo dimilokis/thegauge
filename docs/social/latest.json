@@ -1,12 +1,12 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T09:15:56.897200+00:00",
+ "generated_at": "2026-12-06T10:45:52.041417+00:00",
  "assets": [
   {
    "symbol": "XEC",
    "name": "eCash",
-   "sigma": 18.74,
-   "from_btc_pct": 22,
+   "sigma": 14.33,
+   "from_btc_pct": 35,
    "verdict": "Neutral",
    "file": "XEC.png"
   },
