@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T14:15:54.259392+00:00",
+ "generated_at": "2026-12-06T14:30:59.732652+00:00",
  "assets": [
   {
    "symbol": "XEC",
@@ -9,6 +9,14 @@
    "from_btc_pct": 35,
    "verdict": "Neutral",
    "file": "XEC.png"
+  },
+  {
+   "symbol": "ESP",
+   "name": "Espresso",
+   "sigma": 4.66,
+   "from_btc_pct": 37,
+   "verdict": "Neutral",
+   "file": "ESP.png"
   },
   {
    "symbol": "XVG",
