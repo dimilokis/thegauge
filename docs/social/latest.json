@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T10:45:52.041417+00:00",
+ "generated_at": "2026-12-06T11:45:25.424333+00:00",
  "assets": [
   {
    "symbol": "XEC",
@@ -17,6 +17,14 @@
    "from_btc_pct": 30,
    "verdict": "Oversold",
    "file": "XVG.png"
+  },
+  {
+   "symbol": "MET",
+   "name": "Meteora",
+   "sigma": 3.52,
+   "from_btc_pct": 32,
+   "verdict": "Oversold",
+   "file": "MET.png"
   },
   {
    "symbol": "PROM",
