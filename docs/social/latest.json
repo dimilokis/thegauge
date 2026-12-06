@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T22:16:01.645418+00:00",
+ "generated_at": "2026-12-06T22:30:59.482019+00:00",
  "assets": [
   {
    "symbol": "XEC",
@@ -13,8 +13,8 @@
   {
    "symbol": "ESP",
    "name": "Espresso",
-   "sigma": 6.78,
-   "from_btc_pct": 40,
+   "sigma": 6.72,
+   "from_btc_pct": 38,
    "verdict": "Overbought",
    "file": "ESP.png"
   },
