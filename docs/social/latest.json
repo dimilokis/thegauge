@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T11:16:07.013164+00:00",
+ "generated_at": "2026-12-07T11:45:56.237814+00:00",
  "assets": [
   {
    "symbol": "SAPIEN",
@@ -9,6 +9,14 @@
    "from_btc_pct": 26,
    "verdict": "Neutral",
    "file": "SAPIEN.png"
+  },
+  {
+   "symbol": "ESP",
+   "name": "Espresso",
+   "sigma": 6.3,
+   "from_btc_pct": 40,
+   "verdict": "Overbought",
+   "file": "ESP.png"
   },
   {
    "symbol": "CKB",
