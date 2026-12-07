@@ -1,7 +1,15 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T18:01:02.735467+00:00",
+ "generated_at": "2026-12-07T19:45:54.906450+00:00",
  "assets": [
+  {
+   "symbol": "BB",
+   "name": "BounceBit",
+   "sigma": 9.98,
+   "from_btc_pct": 31,
+   "verdict": "Neutral",
+   "file": "BB.png"
+  },
   {
    "symbol": "ESP",
    "name": "Espresso",
