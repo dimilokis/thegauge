@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T15:01:06.012601+00:00",
+ "generated_at": "2026-12-07T15:45:58.368775+00:00",
  "assets": [
   {
    "symbol": "ESP",
@@ -19,20 +19,20 @@
    "file": "CKB.png"
   },
   {
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 2.94,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "SAPIEN.png"
+  },
+  {
    "symbol": "FF",
    "name": "Falcon Finance",
    "sigma": 2.92,
    "from_btc_pct": 15,
    "verdict": "Oversold",
    "file": "FF.png"
-  },
-  {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 2.69,
-   "from_btc_pct": 37,
-   "verdict": "Oversold",
-   "file": "SAPIEN.png"
   },
   {
    "symbol": "SOMI",
