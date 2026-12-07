@@ -1,15 +1,7 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T11:45:56.237814+00:00",
+ "generated_at": "2026-12-07T14:45:58.669553+00:00",
  "assets": [
-  {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 13.29,
-   "from_btc_pct": 26,
-   "verdict": "Neutral",
-   "file": "SAPIEN.png"
-  },
   {
    "symbol": "ESP",
    "name": "Espresso",
@@ -33,6 +25,14 @@
    "from_btc_pct": 15,
    "verdict": "Oversold",
    "file": "FF.png"
+  },
+  {
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 2.69,
+   "from_btc_pct": 37,
+   "verdict": "Oversold",
+   "file": "SAPIEN.png"
   },
   {
    "symbol": "\u5e01\u5b89\u4eba\u751f",
