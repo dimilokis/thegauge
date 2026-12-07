@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T21:15:58.642286+00:00",
+ "generated_at": "2026-12-07T21:45:55.981676+00:00",
  "assets": [
   {
    "symbol": "BB",
    "name": "BounceBit",
-   "sigma": 6.64,
+   "sigma": 6.29,
    "from_btc_pct": 39,
    "verdict": "Oversold",
    "file": "BB.png"
