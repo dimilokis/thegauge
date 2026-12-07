@@ -1,13 +1,13 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T19:45:54.906450+00:00",
+ "generated_at": "2026-12-07T20:15:56.376354+00:00",
  "assets": [
   {
    "symbol": "BB",
    "name": "BounceBit",
-   "sigma": 9.98,
-   "from_btc_pct": 31,
-   "verdict": "Neutral",
+   "sigma": 6.64,
+   "from_btc_pct": 39,
+   "verdict": "Oversold",
    "file": "BB.png"
   },
   {
@@ -35,20 +35,20 @@
    "file": "CKB.png"
   },
   {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 2.94,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "SAPIEN.png"
-  },
-  {
    "symbol": "FF",
    "name": "Falcon Finance",
    "sigma": 2.92,
    "from_btc_pct": 15,
    "verdict": "Oversold",
    "file": "FF.png"
+  },
+  {
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 2.78,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "SAPIEN.png"
   },
   {
    "symbol": "SOMI",
