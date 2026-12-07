@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T14:45:58.669553+00:00",
+ "generated_at": "2026-12-07T15:01:06.012601+00:00",
  "assets": [
   {
    "symbol": "ESP",
@@ -33,6 +33,14 @@
    "from_btc_pct": 37,
    "verdict": "Oversold",
    "file": "SAPIEN.png"
+  },
+  {
+   "symbol": "SOMI",
+   "name": "Somnia",
+   "sigma": 2.57,
+   "from_btc_pct": 3,
+   "verdict": "Neutral",
+   "file": "SOMI.png"
   },
   {
    "symbol": "\u5e01\u5b89\u4eba\u751f",
