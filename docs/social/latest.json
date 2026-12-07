@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T15:45:58.368775+00:00",
+ "generated_at": "2026-12-07T16:15:55.275264+00:00",
  "assets": [
   {
    "symbol": "ESP",
@@ -9,6 +9,14 @@
    "from_btc_pct": 40,
    "verdict": "Overbought",
    "file": "ESP.png"
+  },
+  {
+   "symbol": "LINEA",
+   "name": "Linea",
+   "sigma": 3.54,
+   "from_btc_pct": 17,
+   "verdict": "Neutral",
+   "file": "LINEA.png"
   },
   {
    "symbol": "CKB",
