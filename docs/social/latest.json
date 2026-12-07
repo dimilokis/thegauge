@@ -1,7 +1,15 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T06:45:59.143779+00:00",
+ "generated_at": "2026-12-07T07:45:58.433852+00:00",
  "assets": [
+  {
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 13.29,
+   "from_btc_pct": 26,
+   "verdict": "Neutral",
+   "file": "SAPIEN.png"
+  },
   {
    "symbol": "CKB",
    "name": "Nervos Network",
