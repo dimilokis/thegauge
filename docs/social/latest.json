@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T11:01:08.777496+00:00",
+ "generated_at": "2026-12-07T11:16:07.013164+00:00",
  "assets": [
   {
    "symbol": "SAPIEN",
@@ -19,20 +19,20 @@
    "file": "CKB.png"
   },
   {
+   "symbol": "FF",
+   "name": "Falcon Finance",
+   "sigma": 2.92,
+   "from_btc_pct": 15,
+   "verdict": "Oversold",
+   "file": "FF.png"
+  },
+  {
    "symbol": "\u5e01\u5b89\u4eba\u751f",
    "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
    "sigma": 2.56,
    "from_btc_pct": 9,
    "verdict": "Neutral",
    "file": "\u5e01\u5b89\u4eba\u751f.png"
-  },
-  {
-   "symbol": "FF",
-   "name": "Falcon Finance",
-   "sigma": 2.51,
-   "from_btc_pct": 18,
-   "verdict": "Oversold",
-   "file": "FF.png"
   }
  ]
 }
