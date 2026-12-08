@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T21:00:59.033359+00:00",
+ "generated_at": "2026-12-08T21:15:50.572719+00:00",
  "assets": [
   {
    "symbol": "SNXXB",
@@ -67,6 +67,14 @@
    "file": "LINEA.png"
   },
   {
+   "symbol": "1000CHEEMS",
+   "name": "Cheems Token",
+   "sigma": 2.68,
+   "from_btc_pct": 37,
+   "verdict": "Neutral",
+   "file": "1000CHEEMS.png"
+  },
+  {
    "symbol": "WIN",
    "name": "WINkLink",
    "sigma": 2.62,
@@ -89,14 +97,6 @@
    "from_btc_pct": 25,
    "verdict": "Oversold",
    "file": "MOVR.png"
-  },
-  {
-   "symbol": "1000CHEEMS",
-   "name": "Cheems Token",
-   "sigma": 2.54,
-   "from_btc_pct": 36,
-   "verdict": "Neutral",
-   "file": "1000CHEEMS.png"
   }
  ]
 }
