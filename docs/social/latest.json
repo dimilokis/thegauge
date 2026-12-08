@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T12:31:00.902780+00:00",
+ "generated_at": "2026-12-08T12:45:56.625335+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -25,6 +25,14 @@
    "from_btc_pct": 38,
    "verdict": "Neutral",
    "file": "1000CHEEMS.png"
+  },
+  {
+   "symbol": "SOMI",
+   "name": "Somnia",
+   "sigma": 2.8,
+   "from_btc_pct": 5,
+   "verdict": "Neutral",
+   "file": "SOMI.png"
   },
   {
    "symbol": "LINEA",
