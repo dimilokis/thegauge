@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T11:01:02.526141+00:00",
+ "generated_at": "2026-12-08T12:15:49.055160+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -21,8 +21,8 @@
   {
    "symbol": "1000CHEEMS",
    "name": "Cheems Token",
-   "sigma": 2.61,
-   "from_btc_pct": 37,
+   "sigma": 2.82,
+   "from_btc_pct": 38,
    "verdict": "Neutral",
    "file": "1000CHEEMS.png"
   },
