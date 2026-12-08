@@ -1,7 +1,15 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T18:01:15.269017+00:00",
+ "generated_at": "2026-12-08T18:15:50.637248+00:00",
  "assets": [
+  {
+   "symbol": "SNXXB",
+   "name": "Tradr 2X Long SNDK ETF (bStocks Tokenized ETF)",
+   "sigma": 76.56,
+   "from_btc_pct": 1,
+   "verdict": "Strong Uptrend",
+   "file": "SNXXB.png"
+  },
   {
    "symbol": "EDEN",
    "name": "OpenEden",
@@ -17,6 +25,14 @@
    "from_btc_pct": 29,
    "verdict": "Neutral",
    "file": "NMR.png"
+  },
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "sigma": 3.02,
+   "from_btc_pct": 34,
+   "verdict": "Neutral",
+   "file": "ENA.png"
   },
   {
    "symbol": "PROVE",
