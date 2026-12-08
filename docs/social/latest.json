@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T12:15:49.055160+00:00",
+ "generated_at": "2026-12-08T12:31:00.902780+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -27,20 +27,20 @@
    "file": "1000CHEEMS.png"
   },
   {
+   "symbol": "LINEA",
+   "name": "Linea",
+   "sigma": 2.71,
+   "from_btc_pct": 16,
+   "verdict": "Neutral",
+   "file": "LINEA.png"
+  },
+  {
    "symbol": "WIN",
    "name": "WINkLink",
    "sigma": 2.57,
    "from_btc_pct": 39,
    "verdict": "Neutral",
    "file": "WIN.png"
-  },
-  {
-   "symbol": "LINEA",
-   "name": "Linea",
-   "sigma": 2.52,
-   "from_btc_pct": 16,
-   "verdict": "Neutral",
-   "file": "LINEA.png"
   }
  ]
 }
