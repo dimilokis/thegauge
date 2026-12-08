@@ -1,12 +1,12 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T04:01:00.849501+00:00",
+ "generated_at": "2026-12-08T04:30:55.941765+00:00",
  "assets": [
   {
    "symbol": "EDEN",
    "name": "OpenEden",
-   "sigma": 4.87,
-   "from_btc_pct": 40,
+   "sigma": 7.16,
+   "from_btc_pct": 32,
    "verdict": "Neutral",
    "file": "EDEN.png"
   }
