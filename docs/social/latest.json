@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T09:00:56.547576+00:00",
+ "generated_at": "2026-12-08T10:30:51.919895+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -11,20 +11,20 @@
    "file": "EDEN.png"
   },
   {
-   "symbol": "WIN",
-   "name": "WINkLink",
-   "sigma": 4.43,
-   "from_btc_pct": 36,
-   "verdict": "Neutral",
-   "file": "WIN.png"
-  },
-  {
    "symbol": "NMR",
    "name": "Numeraire",
    "sigma": 3.02,
    "from_btc_pct": 29,
    "verdict": "Neutral",
    "file": "NMR.png"
+  },
+  {
+   "symbol": "WIN",
+   "name": "WINkLink",
+   "sigma": 2.57,
+   "from_btc_pct": 39,
+   "verdict": "Neutral",
+   "file": "WIN.png"
   },
   {
    "symbol": "LINEA",
