@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T04:30:55.941765+00:00",
+ "generated_at": "2026-12-08T07:00:57.739719+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -9,6 +9,14 @@
    "from_btc_pct": 32,
    "verdict": "Neutral",
    "file": "EDEN.png"
+  },
+  {
+   "symbol": "NMR",
+   "name": "Numeraire",
+   "sigma": 3.31,
+   "from_btc_pct": 28,
+   "verdict": "Neutral",
+   "file": "NMR.png"
   }
  ]
 }
