@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T22:45:50.085240+00:00",
+ "generated_at": "2026-12-08T23:00:58.020425+00:00",
  "assets": [
   {
    "symbol": "SNXXB",
@@ -51,14 +51,6 @@
    "file": "ESP.png"
   },
   {
-   "symbol": "LINEA",
-   "name": "Linea",
-   "sigma": 2.73,
-   "from_btc_pct": 16,
-   "verdict": "Neutral",
-   "file": "LINEA.png"
-  },
-  {
    "symbol": "1000CHEEMS",
    "name": "Cheems Token",
    "sigma": 2.68,
@@ -97,6 +89,14 @@
    "from_btc_pct": 24,
    "verdict": "Oversold",
    "file": "MOVR.png"
+  },
+  {
+   "symbol": "LINEA",
+   "name": "Linea",
+   "sigma": 2.52,
+   "from_btc_pct": 16,
+   "verdict": "Neutral",
+   "file": "LINEA.png"
   }
  ]
 }
