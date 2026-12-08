@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T17:01:10.849509+00:00",
+ "generated_at": "2026-12-08T17:45:53.605215+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -11,20 +11,20 @@
    "file": "EDEN.png"
   },
   {
-   "symbol": "PROVE",
-   "name": "Succinct",
-   "sigma": 3.16,
-   "from_btc_pct": 39,
-   "verdict": "Oversold",
-   "file": "PROVE.png"
-  },
-  {
    "symbol": "NMR",
    "name": "Numeraire",
    "sigma": 3.02,
    "from_btc_pct": 29,
    "verdict": "Neutral",
    "file": "NMR.png"
+  },
+  {
+   "symbol": "PROVE",
+   "name": "Succinct",
+   "sigma": 2.84,
+   "from_btc_pct": 36,
+   "verdict": "Oversold",
+   "file": "PROVE.png"
   },
   {
    "symbol": "SAPIEN",
