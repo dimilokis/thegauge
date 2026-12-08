@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T22:15:51.986982+00:00",
+ "generated_at": "2026-12-08T22:45:50.085240+00:00",
  "assets": [
   {
    "symbol": "SNXXB",
@@ -67,6 +67,14 @@
    "file": "1000CHEEMS.png"
   },
   {
+   "symbol": "PROVE",
+   "name": "Succinct",
+   "sigma": 2.64,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "PROVE.png"
+  },
+  {
    "symbol": "WIN",
    "name": "WINkLink",
    "sigma": 2.62,
@@ -85,18 +93,10 @@
   {
    "symbol": "MOVR",
    "name": "Moonriver",
-   "sigma": 2.57,
-   "from_btc_pct": 25,
+   "sigma": 2.54,
+   "from_btc_pct": 24,
    "verdict": "Oversold",
    "file": "MOVR.png"
-  },
-  {
-   "symbol": "PROVE",
-   "name": "Succinct",
-   "sigma": 2.53,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "PROVE.png"
   }
  ]
 }
