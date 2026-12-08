@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T14:45:55.139591+00:00",
+ "generated_at": "2026-12-08T15:15:56.009986+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -51,6 +51,14 @@
    "file": "ESP.png"
   },
   {
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 2.71,
+   "from_btc_pct": 36,
+   "verdict": "Oversold",
+   "file": "SAPIEN.png"
+  },
+  {
    "symbol": "WIN",
    "name": "WINkLink",
    "sigma": 2.69,
@@ -73,14 +81,6 @@
    "from_btc_pct": 24,
    "verdict": "Oversold",
    "file": "MOVR.png"
-  },
-  {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 2.51,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "SAPIEN.png"
   }
  ]
 }
