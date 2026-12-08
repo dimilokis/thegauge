@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T13:01:06.853902+00:00",
+ "generated_at": "2026-12-08T13:30:56.460764+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -41,6 +41,14 @@
    "from_btc_pct": 16,
    "verdict": "Neutral",
    "file": "LINEA.png"
+  },
+  {
+   "symbol": "MOVR",
+   "name": "Moonriver",
+   "sigma": 2.63,
+   "from_btc_pct": 24,
+   "verdict": "Oversold",
+   "file": "MOVR.png"
   },
   {
    "symbol": "WIN",
