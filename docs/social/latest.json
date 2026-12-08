@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T23:16:03.790059+00:00",
+ "generated_at": "2026-12-08T23:31:00.799377+00:00",
  "assets": [
   {
    "symbol": "SNXXB",
@@ -17,6 +17,14 @@
    "from_btc_pct": 32,
    "verdict": "Neutral",
    "file": "EDEN.png"
+  },
+  {
+   "symbol": "WIN",
+   "name": "WINkLink",
+   "sigma": 3.17,
+   "from_btc_pct": 38,
+   "verdict": "Neutral",
+   "file": "WIN.png"
   },
   {
    "symbol": "ENA",
@@ -67,14 +75,6 @@
    "file": "PROVE.png"
   },
   {
-   "symbol": "WIN",
-   "name": "WINkLink",
-   "sigma": 2.62,
-   "from_btc_pct": 37,
-   "verdict": "Neutral",
-   "file": "WIN.png"
-  },
-  {
    "symbol": "NMR",
    "name": "Numeraire",
    "sigma": 2.61,
@@ -85,8 +85,8 @@
   {
    "symbol": "MOVR",
    "name": "Moonriver",
-   "sigma": 2.54,
-   "from_btc_pct": 24,
+   "sigma": 2.55,
+   "from_btc_pct": 25,
    "verdict": "Oversold",
    "file": "MOVR.png"
   },
