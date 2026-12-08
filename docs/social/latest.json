@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T17:45:53.605215+00:00",
+ "generated_at": "2026-12-08T18:01:15.269017+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -33,14 +33,6 @@
    "from_btc_pct": 34,
    "verdict": "Oversold",
    "file": "SAPIEN.png"
-  },
-  {
-   "symbol": "1000CHEEMS",
-   "name": "Cheems Token",
-   "sigma": 2.82,
-   "from_btc_pct": 38,
-   "verdict": "Neutral",
-   "file": "1000CHEEMS.png"
   },
   {
    "symbol": "SOMI",
@@ -77,10 +69,18 @@
   {
    "symbol": "WIN",
    "name": "WINkLink",
-   "sigma": 2.57,
-   "from_btc_pct": 35,
+   "sigma": 2.62,
+   "from_btc_pct": 37,
    "verdict": "Neutral",
    "file": "WIN.png"
+  },
+  {
+   "symbol": "1000CHEEMS",
+   "name": "Cheems Token",
+   "sigma": 2.54,
+   "from_btc_pct": 36,
+   "verdict": "Neutral",
+   "file": "1000CHEEMS.png"
   }
  ]
 }
