@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T18:15:50.637248+00:00",
+ "generated_at": "2026-12-08T19:15:56.920046+00:00",
  "assets": [
   {
    "symbol": "SNXXB",
@@ -17,14 +17,6 @@
    "from_btc_pct": 32,
    "verdict": "Neutral",
    "file": "EDEN.png"
-  },
-  {
-   "symbol": "NMR",
-   "name": "Numeraire",
-   "sigma": 3.02,
-   "from_btc_pct": 29,
-   "verdict": "Neutral",
-   "file": "NMR.png"
   },
   {
    "symbol": "ENA",
@@ -89,6 +81,14 @@
    "from_btc_pct": 37,
    "verdict": "Neutral",
    "file": "WIN.png"
+  },
+  {
+   "symbol": "NMR",
+   "name": "Numeraire",
+   "sigma": 2.61,
+   "from_btc_pct": 32,
+   "verdict": "Oversold",
+   "file": "NMR.png"
   },
   {
    "symbol": "1000CHEEMS",
