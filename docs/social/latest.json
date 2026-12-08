@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T12:45:56.625335+00:00",
+ "generated_at": "2026-12-08T13:01:06.853902+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -37,7 +37,7 @@
   {
    "symbol": "LINEA",
    "name": "Linea",
-   "sigma": 2.71,
+   "sigma": 2.63,
    "from_btc_pct": 16,
    "verdict": "Neutral",
    "file": "LINEA.png"
