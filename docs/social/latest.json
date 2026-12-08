@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T14:15:58.148463+00:00",
+ "generated_at": "2026-12-08T14:45:55.139591+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -41,6 +41,14 @@
    "from_btc_pct": 5,
    "verdict": "Neutral",
    "file": "SOMI.png"
+  },
+  {
+   "symbol": "ESP",
+   "name": "Espresso",
+   "sigma": 2.77,
+   "from_btc_pct": 36,
+   "verdict": "Neutral",
+   "file": "ESP.png"
   },
   {
    "symbol": "WIN",
