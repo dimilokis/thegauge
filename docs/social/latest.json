@@ -1,15 +1,7 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T23:45:50.595097+00:00",
+ "generated_at": "2026-12-08T00:30:59.420277+00:00",
  "assets": [
-  {
-   "symbol": "BB",
-   "name": "BounceBit",
-   "sigma": 6.29,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "BB.png"
-  },
   {
    "symbol": "ESP",
    "name": "Espresso",
@@ -17,6 +9,14 @@
    "from_btc_pct": 40,
    "verdict": "Overbought",
    "file": "ESP.png"
+  },
+  {
+   "symbol": "BB",
+   "name": "BounceBit",
+   "sigma": 3.92,
+   "from_btc_pct": 33,
+   "verdict": "Neutral",
+   "file": "BB.png"
   },
   {
    "symbol": "LINEA",
