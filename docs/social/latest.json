@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T14:01:02.543977+00:00",
+ "generated_at": "2026-12-08T14:15:58.148463+00:00",
  "assets": [
   {
    "symbol": "EDEN",
@@ -9,6 +9,14 @@
    "from_btc_pct": 32,
    "verdict": "Neutral",
    "file": "EDEN.png"
+  },
+  {
+   "symbol": "PROVE",
+   "name": "Succinct",
+   "sigma": 3.16,
+   "from_btc_pct": 39,
+   "verdict": "Oversold",
+   "file": "PROVE.png"
   },
   {
    "symbol": "NMR",
