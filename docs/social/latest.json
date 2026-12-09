@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T19:15:51.711379+00:00",
+ "generated_at": "2026-12-09T19:30:57.634762+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -73,6 +73,14 @@
    "from_btc_pct": 21,
    "verdict": "Neutral",
    "file": "1000CHEEMS.png"
+  },
+  {
+   "symbol": "NIL",
+   "name": "Nillion",
+   "sigma": 2.63,
+   "from_btc_pct": 39,
+   "verdict": "Neutral",
+   "file": "NIL.png"
   },
   {
    "symbol": "EDEN",
