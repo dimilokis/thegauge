@@ -1,20 +1,20 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T04:15:51.881506+00:00",
+ "generated_at": "2026-12-09T06:15:58.244147+00:00",
  "assets": [
   {
    "symbol": "KAT",
    "name": "Katana",
-   "sigma": 5.07,
-   "from_btc_pct": 39,
+   "sigma": 6.16,
+   "from_btc_pct": 36,
    "verdict": "Neutral",
    "file": "KAT.png"
   },
   {
    "symbol": "FF",
    "name": "Falcon Finance",
-   "sigma": 2.63,
-   "from_btc_pct": 10,
+   "sigma": 3.46,
+   "from_btc_pct": 8,
    "verdict": "Oversold",
    "file": "FF.png"
   }
