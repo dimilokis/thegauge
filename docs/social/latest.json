@@ -1,12 +1,12 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T11:01:03.144673+00:00",
+ "generated_at": "2026-12-09T11:15:58.486984+00:00",
  "assets": [
   {
    "symbol": "KAT",
    "name": "Katana",
-   "sigma": 6.05,
-   "from_btc_pct": 40,
+   "sigma": 8.11,
+   "from_btc_pct": 37,
    "verdict": "Neutral",
    "file": "KAT.png"
   },
