@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T21:01:05.550616+00:00",
+ "generated_at": "2026-12-09T23:45:53.663431+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -67,14 +67,6 @@
    "file": "SOMI.png"
   },
   {
-   "symbol": "HYPE",
-   "name": "Hyperliquid",
-   "sigma": 2.72,
-   "from_btc_pct": 33,
-   "verdict": "Neutral",
-   "file": "HYPE.png"
-  },
-  {
    "symbol": "1000CHEEMS",
    "name": "Cheems Token",
    "sigma": 2.7,
@@ -89,6 +81,14 @@
    "from_btc_pct": 39,
    "verdict": "Neutral",
    "file": "NIL.png"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "sigma": 2.63,
+   "from_btc_pct": 35,
+   "verdict": "Neutral",
+   "file": "HYPE.png"
   },
   {
    "symbol": "EDEN",
