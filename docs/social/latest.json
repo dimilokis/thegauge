@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T12:45:50.062390+00:00",
+ "generated_at": "2026-12-09T13:01:03.902135+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -35,12 +35,28 @@
    "file": "FF.png"
   },
   {
+   "symbol": "HEI",
+   "name": "Heima",
+   "sigma": 3.21,
+   "from_btc_pct": 39,
+   "verdict": "Oversold",
+   "file": "HEI.png"
+  },
+  {
    "symbol": "EDEN",
    "name": "OpenEden",
    "sigma": 3.11,
    "from_btc_pct": 8,
    "verdict": "Overbought",
    "file": "EDEN.png"
+  },
+  {
+   "symbol": "1000CHEEMS",
+   "name": "Cheems Token",
+   "sigma": 2.7,
+   "from_btc_pct": 21,
+   "verdict": "Neutral",
+   "file": "1000CHEEMS.png"
   }
  ]
 }
