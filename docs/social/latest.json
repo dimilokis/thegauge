@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T17:30:56.521527+00:00",
+ "generated_at": "2026-12-09T18:30:54.150782+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -17,6 +17,14 @@
    "from_btc_pct": 37,
    "verdict": "Neutral",
    "file": "KAT.png"
+  },
+  {
+   "symbol": "BANANAS31",
+   "name": "Banana For Scale",
+   "sigma": 4.73,
+   "from_btc_pct": 35,
+   "verdict": "Neutral",
+   "file": "BANANAS31.png"
   },
   {
    "symbol": "ALLO",
