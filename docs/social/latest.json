@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T11:45:53.710731+00:00",
+ "generated_at": "2026-12-09T12:45:50.062390+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -17,6 +17,14 @@
    "from_btc_pct": 37,
    "verdict": "Neutral",
    "file": "KAT.png"
+  },
+  {
+   "symbol": "ALLO",
+   "name": "Allora",
+   "sigma": 3.73,
+   "from_btc_pct": 30,
+   "verdict": "Oversold",
+   "file": "ALLO.png"
   },
   {
    "symbol": "FF",
