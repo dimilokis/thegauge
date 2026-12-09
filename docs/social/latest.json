@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T13:30:59.821520+00:00",
+ "generated_at": "2026-12-09T13:45:56.531456+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -45,8 +45,8 @@
   {
    "symbol": "EDEN",
    "name": "OpenEden",
-   "sigma": 3.11,
-   "from_btc_pct": 8,
+   "sigma": 2.75,
+   "from_btc_pct": 9,
    "verdict": "Overbought",
    "file": "EDEN.png"
   },
