@@ -1,7 +1,15 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T03:15:53.477643+00:00",
+ "generated_at": "2026-12-09T04:15:51.881506+00:00",
  "assets": [
+  {
+   "symbol": "KAT",
+   "name": "Katana",
+   "sigma": 5.07,
+   "from_btc_pct": 39,
+   "verdict": "Neutral",
+   "file": "KAT.png"
+  },
   {
    "symbol": "FF",
    "name": "Falcon Finance",
