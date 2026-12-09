@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T23:31:00.799377+00:00",
+ "generated_at": "2026-12-09T00:15:55.596999+00:00",
  "assets": [
   {
    "symbol": "SNXXB",
@@ -33,6 +33,14 @@
    "from_btc_pct": 34,
    "verdict": "Neutral",
    "file": "ENA.png"
+  },
+  {
+   "symbol": "NMR",
+   "name": "Numeraire",
+   "sigma": 3.0,
+   "from_btc_pct": 25,
+   "verdict": "Neutral",
+   "file": "NMR.png"
   },
   {
    "symbol": "SAPIEN",
@@ -73,14 +81,6 @@
    "from_btc_pct": 40,
    "verdict": "Oversold",
    "file": "PROVE.png"
-  },
-  {
-   "symbol": "NMR",
-   "name": "Numeraire",
-   "sigma": 2.61,
-   "from_btc_pct": 31,
-   "verdict": "Oversold",
-   "file": "NMR.png"
   },
   {
    "symbol": "MOVR",
