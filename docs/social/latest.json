@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T18:30:54.150782+00:00",
+ "generated_at": "2026-12-09T19:15:51.711379+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -49,6 +49,14 @@
    "from_btc_pct": 39,
    "verdict": "Oversold",
    "file": "HEI.png"
+  },
+  {
+   "symbol": "SOMI",
+   "name": "Somnia",
+   "sigma": 2.86,
+   "from_btc_pct": 9,
+   "verdict": "Neutral",
+   "file": "SOMI.png"
   },
   {
    "symbol": "HYPE",
