@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T16:15:56.341462+00:00",
+ "generated_at": "2026-12-09T17:30:56.521527+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -59,20 +59,20 @@
    "file": "1000CHEEMS.png"
   },
   {
-   "symbol": "MUUB",
-   "name": "Direxion MU Bull 2X ETF (bStocks Tokenized ETF)",
-   "sigma": 2.54,
-   "from_btc_pct": 9,
-   "verdict": "Oversold",
-   "file": "MUUB.png"
-  },
-  {
    "symbol": "EDEN",
    "name": "OpenEden",
    "sigma": 2.54,
    "from_btc_pct": 9,
    "verdict": "Overbought",
    "file": "EDEN.png"
+  },
+  {
+   "symbol": "MUUB",
+   "name": "Direxion MU Bull 2X ETF (bStocks Tokenized ETF)",
+   "sigma": 2.53,
+   "from_btc_pct": 9,
+   "verdict": "Oversold",
+   "file": "MUUB.png"
   }
  ]
 }
