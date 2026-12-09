@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T15:46:09.809707+00:00",
+ "generated_at": "2026-12-09T16:15:56.341462+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -43,14 +43,6 @@
    "file": "HEI.png"
   },
   {
-   "symbol": "EDEN",
-   "name": "OpenEden",
-   "sigma": 2.75,
-   "from_btc_pct": 9,
-   "verdict": "Overbought",
-   "file": "EDEN.png"
-  },
-  {
    "symbol": "HYPE",
    "name": "Hyperliquid",
    "sigma": 2.72,
@@ -73,6 +65,14 @@
    "from_btc_pct": 9,
    "verdict": "Oversold",
    "file": "MUUB.png"
+  },
+  {
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "sigma": 2.54,
+   "from_btc_pct": 9,
+   "verdict": "Overbought",
+   "file": "EDEN.png"
   }
  ]
 }
