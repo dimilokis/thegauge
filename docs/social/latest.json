@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T15:45:53.147789+00:00",
+ "generated_at": "2026-12-10T16:00:58.676870+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -33,6 +33,14 @@
    "from_btc_pct": 36,
    "verdict": "Neutral",
    "file": "LA.png"
+  },
+  {
+   "symbol": "WOO",
+   "name": "WOO",
+   "sigma": 4.04,
+   "from_btc_pct": 35,
+   "verdict": "Overbought",
+   "file": "WOO.png"
   },
   {
    "symbol": "NOM",
@@ -77,24 +85,16 @@
   {
    "symbol": "FF",
    "name": "Falcon Finance",
-   "sigma": 2.63,
-   "from_btc_pct": 5,
+   "sigma": 2.64,
+   "from_btc_pct": 4,
    "verdict": "Oversold",
    "file": "FF.png"
   },
   {
-   "symbol": "ALLO",
-   "name": "Allora",
-   "sigma": 2.55,
-   "from_btc_pct": 31,
-   "verdict": "Neutral",
-   "file": "ALLO.png"
-  },
-  {
    "symbol": "SOMI",
    "name": "Somnia",
-   "sigma": 2.5,
-   "from_btc_pct": 8,
+   "sigma": 2.59,
+   "from_btc_pct": 9,
    "verdict": "Neutral",
    "file": "SOMI.png"
   }
