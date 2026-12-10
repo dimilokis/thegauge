@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T23:45:53.663431+00:00",
+ "generated_at": "2026-12-10T02:45:52.094421+00:00",
  "assets": [
   {
    "symbol": "IOTX",
@@ -67,6 +67,14 @@
    "file": "SOMI.png"
   },
   {
+   "symbol": "RWUSD",
+   "name": "RWUSD",
+   "sigma": 2.86,
+   "from_btc_pct": 0,
+   "verdict": "Neutral",
+   "file": "RWUSD.png"
+  },
+  {
    "symbol": "1000CHEEMS",
    "name": "Cheems Token",
    "sigma": 2.7,
@@ -89,14 +97,6 @@
    "from_btc_pct": 35,
    "verdict": "Neutral",
    "file": "HYPE.png"
-  },
-  {
-   "symbol": "EDEN",
-   "name": "OpenEden",
-   "sigma": 2.54,
-   "from_btc_pct": 9,
-   "verdict": "Overbought",
-   "file": "EDEN.png"
   }
  ]
 }
