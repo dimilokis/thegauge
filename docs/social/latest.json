@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T15:15:53.144259+00:00",
+ "generated_at": "2026-12-10T15:45:53.147789+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -41,6 +41,14 @@
    "from_btc_pct": 28,
    "verdict": "Neutral",
    "file": "NOM.png"
+  },
+  {
+   "symbol": "SHELL",
+   "name": "MyShell",
+   "sigma": 3.45,
+   "from_btc_pct": 0,
+   "verdict": "Overbought",
+   "file": "SHELL.png"
   },
   {
    "symbol": "API3",
