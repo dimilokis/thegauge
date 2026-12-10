@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T09:45:51.020701+00:00",
+ "generated_at": "2026-12-10T10:20:59.164015+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -41,6 +41,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "RWUSD.png"
+  },
+  {
+   "symbol": "ALLO",
+   "name": "Allora",
+   "sigma": 2.59,
+   "from_btc_pct": 31,
+   "verdict": "Neutral",
+   "file": "ALLO.png"
   }
  ]
 }
