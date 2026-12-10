@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T18:30:58.921701+00:00",
+ "generated_at": "2026-12-10T19:15:50.824749+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -51,14 +51,6 @@
    "file": "NOM.png"
   },
   {
-   "symbol": "SKL",
-   "name": "SKALE",
-   "sigma": 3.6,
-   "from_btc_pct": 24,
-   "verdict": "Oversold",
-   "file": "SKL.png"
-  },
-  {
    "symbol": "SHELL",
    "name": "MyShell",
    "sigma": 3.45,
@@ -89,6 +81,14 @@
    "from_btc_pct": 5,
    "verdict": "Overbought",
    "file": "EDEN.png"
+  },
+  {
+   "symbol": "SKL",
+   "name": "SKALE",
+   "sigma": 2.79,
+   "from_btc_pct": 28,
+   "verdict": "Oversold",
+   "file": "SKL.png"
   },
   {
    "symbol": "SOMI",
