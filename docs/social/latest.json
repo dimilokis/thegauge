@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T21:30:55.469230+00:00",
+ "generated_at": "2026-12-10T21:45:45.957998+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -83,20 +83,20 @@
    "file": "EDEN.png"
   },
   {
-   "symbol": "SOMI",
-   "name": "Somnia",
-   "sigma": 2.74,
-   "from_btc_pct": 9,
-   "verdict": "Neutral",
-   "file": "SOMI.png"
-  },
-  {
    "symbol": "SKL",
    "name": "SKALE",
    "sigma": 2.65,
    "from_btc_pct": 29,
    "verdict": "Oversold",
    "file": "SKL.png"
+  },
+  {
+   "symbol": "SOMI",
+   "name": "Somnia",
+   "sigma": 2.55,
+   "from_btc_pct": 9,
+   "verdict": "Neutral",
+   "file": "SOMI.png"
   }
  ]
 }
