@@ -1,7 +1,15 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T07:15:49.945978+00:00",
+ "generated_at": "2026-12-10T09:45:51.020701+00:00",
  "assets": [
+  {
+   "symbol": "UMA",
+   "name": "UMA",
+   "sigma": 21.97,
+   "from_btc_pct": 1,
+   "verdict": "Neutral",
+   "file": "UMA.png"
+  },
   {
    "symbol": "LA",
    "name": "Lagrange",
@@ -17,6 +25,14 @@
    "from_btc_pct": 28,
    "verdict": "Neutral",
    "file": "NOM.png"
+  },
+  {
+   "symbol": "API3",
+   "name": "Api3",
+   "sigma": 3.52,
+   "from_btc_pct": 37,
+   "verdict": "Oversold",
+   "file": "API3.png"
   },
   {
    "symbol": "RWUSD",
