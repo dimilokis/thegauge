@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T23:30:59.449350+00:00",
+ "generated_at": "2026-12-10T23:45:56.510362+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -67,14 +67,6 @@
    "file": "API3.png"
   },
   {
-   "symbol": "SOMI",
-   "name": "Somnia",
-   "sigma": 2.89,
-   "from_btc_pct": 9,
-   "verdict": "Neutral",
-   "file": "SOMI.png"
-  },
-  {
    "symbol": "RWUSD",
    "name": "RWUSD",
    "sigma": 2.86,
@@ -97,6 +89,14 @@
    "from_btc_pct": 29,
    "verdict": "Oversold",
    "file": "SKL.png"
+  },
+  {
+   "symbol": "SOMI",
+   "name": "Somnia",
+   "sigma": 2.5,
+   "from_btc_pct": 10,
+   "verdict": "Neutral",
+   "file": "SOMI.png"
   }
  ]
 }
