@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T10:20:59.164015+00:00",
+ "generated_at": "2026-12-10T10:30:58.191353+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -9,6 +9,14 @@
    "from_btc_pct": 1,
    "verdict": "Neutral",
    "file": "UMA.png"
+  },
+  {
+   "symbol": "RAD",
+   "name": "Radworks",
+   "sigma": 4.82,
+   "from_btc_pct": 25,
+   "verdict": "Oversold",
+   "file": "RAD.png"
   },
   {
    "symbol": "LA",
