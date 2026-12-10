@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T05:46:00.818493+00:00",
+ "generated_at": "2026-12-10T07:15:49.945978+00:00",
  "assets": [
   {
    "symbol": "LA",
@@ -9,6 +9,14 @@
    "from_btc_pct": 36,
    "verdict": "Neutral",
    "file": "LA.png"
+  },
+  {
+   "symbol": "NOM",
+   "name": "Nomina",
+   "sigma": 4.03,
+   "from_btc_pct": 28,
+   "verdict": "Neutral",
+   "file": "NOM.png"
   },
   {
    "symbol": "RWUSD",
