@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T11:45:57.677678+00:00",
+ "generated_at": "2026-12-10T12:15:54.946285+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -57,6 +57,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "RWUSD.png"
+  },
+  {
+   "symbol": "FF",
+   "name": "Falcon Finance",
+   "sigma": 2.61,
+   "from_btc_pct": 5,
+   "verdict": "Oversold",
+   "file": "FF.png"
   },
   {
    "symbol": "EDEN",
