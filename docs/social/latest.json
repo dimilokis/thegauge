@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T11:15:56.916514+00:00",
+ "generated_at": "2026-12-10T11:45:57.677678+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -57,6 +57,14 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "RWUSD.png"
+  },
+  {
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "sigma": 2.58,
+   "from_btc_pct": 5,
+   "verdict": "Overbought",
+   "file": "EDEN.png"
   },
   {
    "symbol": "ALLO",
