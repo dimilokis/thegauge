@@ -1,71 +1,7 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-10T02:45:52.094421+00:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T03:30:56.415722+00:00",
  "assets": [
-  {
-   "symbol": "IOTX",
-   "name": "IoTeX",
-   "sigma": 47.38,
-   "from_btc_pct": 9,
-   "verdict": "Overbought",
-   "file": "IOTX.png"
-  },
-  {
-   "symbol": "KAT",
-   "name": "Katana",
-   "sigma": 8.11,
-   "from_btc_pct": 37,
-   "verdict": "Neutral",
-   "file": "KAT.png"
-  },
-  {
-   "symbol": "BANANAS31",
-   "name": "Banana For Scale",
-   "sigma": 4.73,
-   "from_btc_pct": 35,
-   "verdict": "Neutral",
-   "file": "BANANAS31.png"
-  },
-  {
-   "symbol": "ALLO",
-   "name": "Allora",
-   "sigma": 3.73,
-   "from_btc_pct": 30,
-   "verdict": "Oversold",
-   "file": "ALLO.png"
-  },
-  {
-   "symbol": "FF",
-   "name": "Falcon Finance",
-   "sigma": 3.46,
-   "from_btc_pct": 8,
-   "verdict": "Oversold",
-   "file": "FF.png"
-  },
-  {
-   "symbol": "HEI",
-   "name": "Heima",
-   "sigma": 3.21,
-   "from_btc_pct": 39,
-   "verdict": "Oversold",
-   "file": "HEI.png"
-  },
-  {
-   "symbol": "MUUB",
-   "name": "Direxion MU Bull 2X ETF (bStocks Tokenized ETF)",
-   "sigma": 3.03,
-   "from_btc_pct": 9,
-   "verdict": "Oversold",
-   "file": "MUUB.png"
-  },
-  {
-   "symbol": "SOMI",
-   "name": "Somnia",
-   "sigma": 2.86,
-   "from_btc_pct": 9,
-   "verdict": "Neutral",
-   "file": "SOMI.png"
-  },
   {
    "symbol": "RWUSD",
    "name": "RWUSD",
@@ -73,30 +9,6 @@
    "from_btc_pct": 0,
    "verdict": "Neutral",
    "file": "RWUSD.png"
-  },
-  {
-   "symbol": "1000CHEEMS",
-   "name": "Cheems Token",
-   "sigma": 2.7,
-   "from_btc_pct": 21,
-   "verdict": "Neutral",
-   "file": "1000CHEEMS.png"
-  },
-  {
-   "symbol": "NIL",
-   "name": "Nillion",
-   "sigma": 2.63,
-   "from_btc_pct": 39,
-   "verdict": "Neutral",
-   "file": "NIL.png"
-  },
-  {
-   "symbol": "HYPE",
-   "name": "Hyperliquid",
-   "sigma": 2.63,
-   "from_btc_pct": 35,
-   "verdict": "Neutral",
-   "file": "HYPE.png"
   }
  ]
 }
