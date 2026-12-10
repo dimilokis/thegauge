@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T10:30:58.191353+00:00",
+ "generated_at": "2026-12-10T11:01:02.002331+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -37,8 +37,8 @@
   {
    "symbol": "API3",
    "name": "Api3",
-   "sigma": 3.52,
-   "from_btc_pct": 37,
+   "sigma": 2.98,
+   "from_btc_pct": 40,
    "verdict": "Oversold",
    "file": "API3.png"
   },
