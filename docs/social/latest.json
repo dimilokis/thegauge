@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T11:01:02.002331+00:00",
+ "generated_at": "2026-12-10T11:15:56.916514+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -9,6 +9,14 @@
    "from_btc_pct": 1,
    "verdict": "Neutral",
    "file": "UMA.png"
+  },
+  {
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 8.23,
+   "from_btc_pct": 10,
+   "verdict": "Neutral",
+   "file": "SAPIEN.png"
   },
   {
    "symbol": "RAD",
@@ -53,7 +61,7 @@
   {
    "symbol": "ALLO",
    "name": "Allora",
-   "sigma": 2.59,
+   "sigma": 2.54,
    "from_btc_pct": 31,
    "verdict": "Neutral",
    "file": "ALLO.png"
