@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T14:45:53.961008+00:00",
+ "generated_at": "2026-12-10T15:15:53.144259+00:00",
  "assets": [
   {
    "symbol": "UMA",
@@ -81,6 +81,14 @@
    "from_btc_pct": 31,
    "verdict": "Neutral",
    "file": "ALLO.png"
+  },
+  {
+   "symbol": "SOMI",
+   "name": "Somnia",
+   "sigma": 2.5,
+   "from_btc_pct": 8,
+   "verdict": "Neutral",
+   "file": "SOMI.png"
   }
  ]
 }
