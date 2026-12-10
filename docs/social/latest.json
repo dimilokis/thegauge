@@ -1,7 +1,15 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T04:15:56.907251+00:00",
+ "generated_at": "2026-12-10T05:46:00.818493+00:00",
  "assets": [
+  {
+   "symbol": "LA",
+   "name": "Lagrange",
+   "sigma": 4.63,
+   "from_btc_pct": 36,
+   "verdict": "Neutral",
+   "file": "LA.png"
+  },
   {
    "symbol": "RWUSD",
    "name": "RWUSD",
