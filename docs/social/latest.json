@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T15:15:52.892741+00:00",
+ "generated_at": "2026-12-11T16:00:59.252368+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -49,6 +49,14 @@
    "from_btc_pct": 32,
    "verdict": "Oversold",
    "file": "HEMI.png"
+  },
+  {
+   "symbol": "AVGOB",
+   "name": "Broadcom (bStocks Tokenized Stock)",
+   "sigma": 2.82,
+   "from_btc_pct": 23,
+   "verdict": "Neutral",
+   "file": "AVGOB.png"
   },
   {
    "symbol": "NOM",
