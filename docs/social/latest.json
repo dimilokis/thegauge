@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T15:01:03.387237+00:00",
+ "generated_at": "2026-12-11T15:15:52.892741+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -43,20 +43,20 @@
    "file": "KITE.png"
   },
   {
-   "symbol": "NOM",
-   "name": "Nomina",
-   "sigma": 3.28,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "NOM.png"
-  },
-  {
    "symbol": "HEMI",
    "name": "Hemi",
    "sigma": 3.05,
    "from_btc_pct": 32,
    "verdict": "Oversold",
    "file": "HEMI.png"
+  },
+  {
+   "symbol": "NOM",
+   "name": "Nomina",
+   "sigma": 2.75,
+   "from_btc_pct": 38,
+   "verdict": "Oversold",
+   "file": "NOM.png"
   },
   {
    "symbol": "SAPIEN",
