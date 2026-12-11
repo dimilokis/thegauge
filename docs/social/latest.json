@@ -1,11 +1,11 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T03:31:01.394656+00:00",
+ "generated_at": "2026-12-11T04:15:52.180321+00:00",
  "assets": [
   {
    "symbol": "HEMI",
    "name": "Hemi",
-   "sigma": 2.79,
+   "sigma": 3.05,
    "from_btc_pct": 32,
    "verdict": "Oversold",
    "file": "HEMI.png"
