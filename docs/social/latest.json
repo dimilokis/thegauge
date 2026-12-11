@@ -1,102 +1,14 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T23:45:56.510362+00:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T03:31:01.394656+00:00",
  "assets": [
   {
-   "symbol": "UMA",
-   "name": "UMA",
-   "sigma": 21.97,
-   "from_btc_pct": 1,
-   "verdict": "Neutral",
-   "file": "UMA.png"
-  },
-  {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 8.23,
-   "from_btc_pct": 10,
-   "verdict": "Neutral",
-   "file": "SAPIEN.png"
-  },
-  {
-   "symbol": "RAD",
-   "name": "Radworks",
-   "sigma": 4.82,
-   "from_btc_pct": 25,
+   "symbol": "HEMI",
+   "name": "Hemi",
+   "sigma": 2.79,
+   "from_btc_pct": 32,
    "verdict": "Oversold",
-   "file": "RAD.png"
-  },
-  {
-   "symbol": "LA",
-   "name": "Lagrange",
-   "sigma": 4.63,
-   "from_btc_pct": 36,
-   "verdict": "Neutral",
-   "file": "LA.png"
-  },
-  {
-   "symbol": "WOO",
-   "name": "WOO",
-   "sigma": 4.04,
-   "from_btc_pct": 35,
-   "verdict": "Overbought",
-   "file": "WOO.png"
-  },
-  {
-   "symbol": "NOM",
-   "name": "Nomina",
-   "sigma": 4.03,
-   "from_btc_pct": 28,
-   "verdict": "Neutral",
-   "file": "NOM.png"
-  },
-  {
-   "symbol": "SHELL",
-   "name": "MyShell",
-   "sigma": 3.45,
-   "from_btc_pct": 0,
-   "verdict": "Overbought",
-   "file": "SHELL.png"
-  },
-  {
-   "symbol": "API3",
-   "name": "Api3",
-   "sigma": 2.98,
-   "from_btc_pct": 40,
-   "verdict": "Oversold",
-   "file": "API3.png"
-  },
-  {
-   "symbol": "RWUSD",
-   "name": "RWUSD",
-   "sigma": 2.86,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "RWUSD.png"
-  },
-  {
-   "symbol": "EDEN",
-   "name": "OpenEden",
-   "sigma": 2.84,
-   "from_btc_pct": 5,
-   "verdict": "Overbought",
-   "file": "EDEN.png"
-  },
-  {
-   "symbol": "SKL",
-   "name": "SKALE",
-   "sigma": 2.65,
-   "from_btc_pct": 29,
-   "verdict": "Oversold",
-   "file": "SKL.png"
-  },
-  {
-   "symbol": "SOMI",
-   "name": "Somnia",
-   "sigma": 2.5,
-   "from_btc_pct": 10,
-   "verdict": "Neutral",
-   "file": "SOMI.png"
+   "file": "HEMI.png"
   }
  ]
 }
