@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T09:15:58.465091+00:00",
+ "generated_at": "2026-12-11T09:31:01.326914+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -41,6 +41,14 @@
    "from_btc_pct": 20,
    "verdict": "Neutral",
    "file": "SAPIEN.png"
+  },
+  {
+   "symbol": "SYN",
+   "name": "Synapse",
+   "sigma": 2.57,
+   "from_btc_pct": 11,
+   "verdict": "Oversold",
+   "file": "SYN.png"
   }
  ]
 }
