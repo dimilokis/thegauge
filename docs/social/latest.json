@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T18:01:05.798891+00:00",
+ "generated_at": "2026-12-11T19:31:09.456509+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -67,6 +67,14 @@
    "file": "AVGOB.png"
   },
   {
+   "symbol": "1000CHEEMS",
+   "name": "Cheems Token",
+   "sigma": 2.61,
+   "from_btc_pct": 7,
+   "verdict": "Oversold",
+   "file": "1000CHEEMS.png"
+  },
+  {
    "symbol": "SAPIEN",
    "name": "Sapien",
    "sigma": 2.6,
@@ -89,14 +97,6 @@
    "from_btc_pct": 11,
    "verdict": "Oversold",
    "file": "SYN.png"
-  },
-  {
-   "symbol": "1000CHEEMS",
-   "name": "Cheems Token",
-   "sigma": 2.54,
-   "from_btc_pct": 7,
-   "verdict": "Oversold",
-   "file": "1000CHEEMS.png"
   }
  ]
 }
