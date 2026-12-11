@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T17:01:01.165173+00:00",
+ "generated_at": "2026-12-11T17:45:55.324194+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -73,6 +73,14 @@
    "from_btc_pct": 20,
    "verdict": "Neutral",
    "file": "SAPIEN.png"
+  },
+  {
+   "symbol": "SENT",
+   "name": "Sentient",
+   "sigma": 2.58,
+   "from_btc_pct": 31,
+   "verdict": "Overbought",
+   "file": "SENT.png"
   },
   {
    "symbol": "SYN",
