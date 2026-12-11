@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T13:15:53.175844+00:00",
+ "generated_at": "2026-12-11T14:15:56.888947+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -33,6 +33,14 @@
    "from_btc_pct": 2,
    "verdict": "Oversold",
    "file": "KITE.png"
+  },
+  {
+   "symbol": "NOM",
+   "name": "Nomina",
+   "sigma": 3.28,
+   "from_btc_pct": 40,
+   "verdict": "Oversold",
+   "file": "NOM.png"
   },
   {
    "symbol": "HEMI",
