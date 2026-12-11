@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T06:01:12.527889+00:00",
+ "generated_at": "2026-12-11T06:45:59.836094+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -9,6 +9,14 @@
    "from_btc_pct": 4,
    "verdict": "Neutral",
    "file": "AT.png"
+  },
+  {
+   "symbol": "BABY",
+   "name": "Babylon",
+   "sigma": 9.43,
+   "from_btc_pct": 17,
+   "verdict": "Oversold",
+   "file": "BABY.png"
   },
   {
    "symbol": "HEMI",
