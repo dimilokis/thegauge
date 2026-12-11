@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T09:31:01.326914+00:00",
+ "generated_at": "2026-12-11T13:15:53.175844+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -25,6 +25,14 @@
    "from_btc_pct": 3,
    "verdict": "Neutral",
    "file": "BARD.png"
+  },
+  {
+   "symbol": "KITE",
+   "name": "Kite",
+   "sigma": 3.96,
+   "from_btc_pct": 2,
+   "verdict": "Oversold",
+   "file": "KITE.png"
   },
   {
    "symbol": "HEMI",
