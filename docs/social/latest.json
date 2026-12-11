@@ -1,7 +1,15 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T04:15:52.180321+00:00",
+ "generated_at": "2026-12-11T06:01:12.527889+00:00",
  "assets": [
+  {
+   "symbol": "AT",
+   "name": "Apro",
+   "sigma": 11.7,
+   "from_btc_pct": 4,
+   "verdict": "Neutral",
+   "file": "AT.png"
+  },
   {
    "symbol": "HEMI",
    "name": "Hemi",
@@ -9,6 +17,14 @@
    "from_btc_pct": 32,
    "verdict": "Oversold",
    "file": "HEMI.png"
+  },
+  {
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 2.6,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "SAPIEN.png"
   }
  ]
 }
