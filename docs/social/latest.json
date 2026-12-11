@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T16:00:59.252368+00:00",
+ "generated_at": "2026-12-11T17:01:01.165173+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -51,20 +51,20 @@
    "file": "HEMI.png"
   },
   {
-   "symbol": "AVGOB",
-   "name": "Broadcom (bStocks Tokenized Stock)",
-   "sigma": 2.82,
-   "from_btc_pct": 23,
-   "verdict": "Neutral",
-   "file": "AVGOB.png"
-  },
-  {
    "symbol": "NOM",
    "name": "Nomina",
    "sigma": 2.75,
    "from_btc_pct": 38,
    "verdict": "Oversold",
    "file": "NOM.png"
+  },
+  {
+   "symbol": "AVGOB",
+   "name": "Broadcom (bStocks Tokenized Stock)",
+   "sigma": 2.7,
+   "from_btc_pct": 23,
+   "verdict": "Neutral",
+   "file": "AVGOB.png"
   },
   {
    "symbol": "SAPIEN",
@@ -81,6 +81,14 @@
    "from_btc_pct": 11,
    "verdict": "Oversold",
    "file": "SYN.png"
+  },
+  {
+   "symbol": "1000CHEEMS",
+   "name": "Cheems Token",
+   "sigma": 2.54,
+   "from_btc_pct": 7,
+   "verdict": "Oversold",
+   "file": "1000CHEEMS.png"
   }
  ]
 }
