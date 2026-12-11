@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T19:31:09.456509+00:00",
+ "generated_at": "2026-12-11T21:01:09.135188+00:00",
  "assets": [
   {
    "symbol": "AT",
@@ -33,6 +33,14 @@
    "from_btc_pct": 3,
    "verdict": "Neutral",
    "file": "BARD.png"
+  },
+  {
+   "symbol": "STRAX",
+   "name": "Xertra",
+   "sigma": 8.95,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "STRAX.png"
   },
   {
    "symbol": "KITE",
@@ -89,14 +97,6 @@
    "from_btc_pct": 31,
    "verdict": "Overbought",
    "file": "SENT.png"
-  },
-  {
-   "symbol": "SYN",
-   "name": "Synapse",
-   "sigma": 2.57,
-   "from_btc_pct": 11,
-   "verdict": "Oversold",
-   "file": "SYN.png"
   }
  ]
 }
