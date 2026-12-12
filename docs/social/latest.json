@@ -1,102 +1,30 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T21:01:09.135188+00:00",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T10:37:42.944948+00:00",
  "assets": [
   {
-   "symbol": "AT",
-   "name": "Apro",
-   "sigma": 11.7,
-   "from_btc_pct": 4,
-   "verdict": "Neutral",
-   "file": "AT.png"
-  },
-  {
-   "symbol": "ZKC",
-   "name": "Boundless",
-   "sigma": 11.01,
-   "from_btc_pct": 6,
-   "verdict": "Neutral",
-   "file": "ZKC.png"
-  },
-  {
-   "symbol": "BABY",
-   "name": "Babylon",
-   "sigma": 9.43,
-   "from_btc_pct": 17,
-   "verdict": "Oversold",
-   "file": "BABY.png"
-  },
-  {
-   "symbol": "BARD",
-   "name": "Lombard",
-   "sigma": 9.06,
-   "from_btc_pct": 3,
-   "verdict": "Neutral",
-   "file": "BARD.png"
-  },
-  {
-   "symbol": "STRAX",
-   "name": "Xertra",
-   "sigma": 8.95,
-   "from_btc_pct": 20,
-   "verdict": "Neutral",
-   "file": "STRAX.png"
-  },
-  {
-   "symbol": "KITE",
-   "name": "Kite",
-   "sigma": 3.96,
-   "from_btc_pct": 2,
-   "verdict": "Oversold",
-   "file": "KITE.png"
-  },
-  {
-   "symbol": "HEMI",
-   "name": "Hemi",
-   "sigma": 3.05,
-   "from_btc_pct": 32,
-   "verdict": "Oversold",
-   "file": "HEMI.png"
-  },
-  {
-   "symbol": "NOM",
-   "name": "Nomina",
-   "sigma": 2.75,
-   "from_btc_pct": 38,
-   "verdict": "Oversold",
-   "file": "NOM.png"
-  },
-  {
-   "symbol": "AVGOB",
-   "name": "Broadcom (bStocks Tokenized Stock)",
-   "sigma": 2.7,
+   "symbol": "PORTO",
+   "name": "FC Porto",
+   "sigma": 9.92,
    "from_btc_pct": 23,
    "verdict": "Neutral",
-   "file": "AVGOB.png"
+   "file": "PORTO.png"
   },
   {
-   "symbol": "1000CHEEMS",
-   "name": "Cheems Token",
-   "sigma": 2.61,
-   "from_btc_pct": 7,
-   "verdict": "Oversold",
-   "file": "1000CHEEMS.png"
-  },
-  {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 2.6,
-   "from_btc_pct": 20,
+   "symbol": "TFUEL",
+   "name": "Theta Fuel",
+   "sigma": 4.93,
+   "from_btc_pct": 19,
    "verdict": "Neutral",
-   "file": "SAPIEN.png"
+   "file": "TFUEL.png"
   },
   {
-   "symbol": "SENT",
-   "name": "Sentient",
-   "sigma": 2.58,
-   "from_btc_pct": 31,
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "sigma": 3.44,
+   "from_btc_pct": 6,
    "verdict": "Overbought",
-   "file": "SENT.png"
+   "file": "EDEN.png"
   }
  ]
 }
